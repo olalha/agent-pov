@@ -2,13 +2,12 @@
 
 <p align="center"><b>Watch your coding agent work, from the chair.</b></p>
 
-<!-- PLACEHOLDER: replace both YOUTUBE_LINK below (the button and the picture) with the trailer's YouTube address once it is uploaded -->
 <p align="center">
-  <a href="YOUTUBE_LINK"><img alt="▶ Watch the trailer (1 min)" src="https://img.shields.io/badge/Watch_the_trailer-1_min-c4302b?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://www.youtube.com/watch?v=W0MOZiwyV3I"><img alt="▶ Watch the trailer (1 min)" src="https://img.shields.io/badge/Watch_the_trailer-1_min-c4302b?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="YOUTUBE_LINK"><img src="docs/images/hero.webp" alt="Watch the trailer. The title screen over the rented room at night: the menu (Watch the demo, Watch my agent, Continue, Library, Scenes) beside the desk, where the laptop sits locked under the lamp"></a>
+  <a href="https://www.youtube.com/watch?v=W0MOZiwyV3I"><img src="docs/images/hero.webp" alt="Watch the trailer. The title screen over the rented room at night: the menu (Watch the demo, Watch my agent, Continue, Library, Scenes) beside the desk, where the laptop sits locked under the lamp"></a>
 </p>
 
 <p align="center">
