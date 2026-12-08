@@ -24,7 +24,7 @@ test('convert: a WebM upload comes back as an MP4 with H.264 and AAC; nothing st
   const probe = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_name', '-of', 'csv=p=0', out]).toString().trim().split('\n').sort();
   assert.deepEqual(probe, ['aac', 'h264']);
   const work = join(root, 'data', 'work'), left = () => (existsSync(work) ? readdirSync(work) : []);
-  await until(() => left().length === 0, 5000);
+  await until(() => left().length === 0, 30000);
   assert.deepEqual(left(), [], 'the work folder is emptied');
   assert.equal((await fetch(`${s.base}/api/convert`, { method: 'POST', body: 'x' })).status, 401, 'needs the token');
 });

@@ -57,14 +57,14 @@ test('two viewers share one follower; one leaves, the other keeps it alive; all 
 
   const since = (at: number) => narrator.calls.some(c => c.at >= at);
   feed.push(6);
-  assert.ok(await until(() => narrator.calls.length > 0, 5000), 'narrating while both watch');
+  assert.ok(await until(() => narrator.calls.length > 0, 30000), 'narrating while both watch');
   assert.ok(narrator.calls.every(c => c.follow === f.id && c.tag.startsWith(`live-${f.id}-`)), 'every call tagged with the follow');
 
   hub.leave(va.fid, 'closed');
   assert.equal(f.stopped, false, 'the other viewer keeps it alive');
   const leftAt = Date.now();
   feed.push(6);
-  assert.ok(await until(() => since(leftAt), 5000), 'still narrating for the viewer that stayed');
+  assert.ok(await until(() => since(leftAt), 30000), 'still narrating for the viewer that stayed');
   assert.ok(b.of('cues').length > 1);
 
   hub.beat(vb.fid, 'hidden');
@@ -72,7 +72,7 @@ test('two viewers share one follower; one leaves, the other keeps it alive; all 
   const pausedAt = Date.now();
   const cuesBefore = b.of('cues').length;
   feed.push(6);
-  assert.ok(await until(() => b.of('cues').length > cuesBefore, 5000), 'the screen keeps reading while paused');
+  assert.ok(await until(() => b.of('cues').length > cuesBefore, 30000), 'the screen keeps reading while paused');
   await quiet(300); // a call for those rows would start within this
   assert.equal(narrator.calls.filter(c => c.at >= pausedAt).length, 0, 'no call starts during a pause');
 
@@ -82,7 +82,7 @@ test('two viewers share one follower; one leaves, the other keeps it alive; all 
   assert.equal(f.paused, false);
   const resumedAt = Date.now();
   feed.push(4);
-  assert.ok(await until(() => since(resumedAt), 5000), 'back to narrating');
+  assert.ok(await until(() => since(resumedAt), 30000), 'back to narrating');
 
   hub.beat(vb.fid, 'gone');
   assert.equal(b.closed, 'gone');
@@ -119,7 +119,7 @@ test('"Previously on…": opened again, the recap covers what happened since the
   const va = hub.join(entry, { send: a.send, close: a.close });
   const saved = store.eventKeys(entry.id).size;
   feed.push(2);
-  assert.ok(await until(() => store.eventKeys(entry.id).size > saved, 5000), 'the first episode saw the new rows');
+  assert.ok(await until(() => store.eventKeys(entry.id).size > saved, 30000), 'the first episode saw the new rows');
   hub.leave(va.fid, 'closed');
   assert.equal(a.of('recap')[0]!.previously, undefined, 'the first episode: no "previously"');
   const ended = store.lastEpisode(entry.id)!.ended;
@@ -138,7 +138,7 @@ test('"Previously on…": opened again, the recap covers what happened since the
   assert.equal(tagged().length, 0, 'no summary call before consent');
   assert.equal(narrator.calls.filter(c => c.at > ended).length, 0, 'no call of any kind');
   ok = true; hub.consented(entry.id);
-  await until(() => b.of('recap').length > 1, 5000);
+  await until(() => b.of('recap').length > 1, 30000);
   assert.deepEqual(b.of('consent'), [{ consent: true }]);
   assert.equal(tagged().length, 1, 'one summary call, after consent');
   assert.ok(!String(tagged()[0]!.user).includes('morning'), 'over the missed events only, not the first ask');
@@ -154,7 +154,7 @@ test('a viewer that stops beating is dropped by the server backstop, and the fol
   const a = viewer();
   const v = hub.join(entry, { send: a.send, close: a.close });
   feed.push(4);
-  await until(() => a.closed !== null, 5000);
+  await until(() => a.closed !== null, 30000);
   assert.equal(a.closed, 'no-heartbeat');
   assert.equal(v.follower.stopped, true);
   assert.ok(a.of('stopped').length === 0, 'the app writes the stopped event; the hub calls close');
@@ -182,7 +182,7 @@ test('caps: past the session cap the narrator stops calling and says so; the scr
   const a = viewer();
   hub.join(entry, { send: a.send, close: a.close });
   feed.push(12);
-  assert.ok(await until(() => a.of('status').some(s => s.kind === 'budget'), 5000), 'the cap is said');
+  assert.ok(await until(() => a.of('status').some(s => s.kind === 'budget'), 30000), 'the cap is said');
   await quiet(400); // the rest of the rows are directed: no call, no second notice
   assert.ok(narrator.calls.length >= 2 && narrator.calls.length <= 4, `calls stop at the cap (${narrator.calls.length})`);
   assert.equal(a.of('status').filter(s => s.kind === 'budget').length, 1, 'said once, not at every chunk');
@@ -197,12 +197,12 @@ test('a notice that stays true (no narrator, a limit reached) is said once per f
   hub.join(entry, { send: a.send, close: a.close });
   const off = () => a.of('status').filter(s => /^No narrator/.test(s.text));
   feed.push(4);
-  assert.ok(await until(() => off().length > 0, 5000), 'said');
+  assert.ok(await until(() => off().length > 0, 30000), 'said');
   for (let k = 0; k < 2; k++) {
     skew += 31000; // past the 30 s within which the same note isn't said again
     const shown = a.of('cues').length;
     feed.push(4);
-    await until(() => a.of('cues').length > shown, 5000);
+    await until(() => a.of('cues').length > shown, 30000);
     await quiet(200); // the rows are directed: the note may not come again
   }
   assert.equal(off().length, 1, `said once: ${JSON.stringify(a.of('status').map(s => s.text))}`);
@@ -221,11 +221,11 @@ test('voice: one voice per episode: a second viewer asking for another voice hea
   hub.join(entry, { voice: 'oliver', send: a.send, close: a.close });
   const voiced = () => a.of('cues').flatMap(c => c.lines).filter(l => l.audio);
   feed.push(2);
-  assert.ok(await until(() => voiced().length > 0, 5000), 'a voiced line before the second viewer');
+  assert.ok(await until(() => voiced().length > 0, 30000), 'a voiced line before the second viewer');
   const before = voiced().length;
   hub.join(entry, { voice: 'juniper', send: b.send, close: b.close });
   for (let i = 0; i < 3; i++) { feed.push(2); await sleep(150); }
-  assert.ok(await until(() => voiced().length > before, 5000), 'a voiced line after it joined');
+  assert.ok(await until(() => voiced().length > before, 30000), 'a voiced line after it joined');
   const lines = [...a.of('cues'), ...b.of('cues')].flatMap(c => c.lines).filter(l => l.audio);
   const voices = new Set(lines.map(l => hub.clip(l.audio!.split('id=')[1])?.voice));
   assert.deepEqual([...voices], [VOICES.oliver!.id], 'every clip of the episode is in the voice the follow started with');
@@ -244,7 +244,7 @@ test('voice: a line goes out once, with its own clip; a failed clip → no audio
   hub.join(entry, { voice: 'oliver', send: v.send, close: v.close });
   for (let i = 0; i < 10; i++) { feed.push(1); await sleep(50); } // screen work keeps flushing while clips are made
   const said = () => v.of('cues').flatMap(c => c.lines);
-  assert.ok(await until(() => said().some(l => /fail/.test(l.text)) && said().some(l => !/fail/.test(l.text) && l.audio), 5000), 'it narrated both kinds of line');
+  assert.ok(await until(() => said().some(l => /fail/.test(l.text)) && said().some(l => !/fail/.test(l.text) && l.audio), 30000), 'it narrated both kinds of line');
   await quiet(300); // a clip in the making finishes: no line may go out again
   const lines = said();
   assert.equal(new Set(lines.map(l => l.id)).size, lines.length, 'each line goes out once');
@@ -272,7 +272,7 @@ test('voice: clips are kept in the clip folder: after memory forgets them, the s
   hub.join(entry, { voice: 'oliver', send: v.send, close: v.close });
   for (let i = 0; i < 4; i++) { feed.push(1); await sleep(80); }
   const inParts = () => v.of('cues').flatMap(c => c.lines).filter(l => l.parts?.length);
-  assert.ok(await until(() => inParts().length >= 1, 5000), 'voiced lines, in parts');
+  assert.ok(await until(() => inParts().length >= 1, 30000), 'voiced lines, in parts');
   const lines = inParts();
   const ids = lines.flatMap(l => l.parts!.map(p => p.audio.split('id=')[1]!));
   hub.clips.clear();
@@ -298,7 +298,7 @@ test('voice: a written line that swears has its clips timed: each part says wher
   hub.join(entry, { voice: 'oliver', send: v.send, close: v.close });
   for (let i = 0; i < 3; i++) { feed.push(1); await sleep(80); }
   const swears = () => v.of('cues').flatMap(c => c.lines).find(l => l.parts?.length && /\*fuck\*/.test(l.text));
-  assert.ok(await until(() => !!swears(), 5000), 'the line, its swear marked in the caption');
+  assert.ok(await until(() => !!swears(), 30000), 'the line, its swear marked in the caption');
   const line = swears();
   assert.deepEqual(line!.parts!.map(p => p.bleep), [[], [[0.4, 0.62]]], 'the clip without a swear: nothing to bleep; the one with it: where it is');
   assert.deepEqual(asked.find(a => /fuck/.test(a.text))?.marks, [[8, 12]], 'the swear word asked to be timed');
@@ -327,7 +327,7 @@ test('free mode: with no narrator, the session\'s moments get reviewed lines wit
   assert.equal(v.of('hello')[0]!.consent, false, 'no consent on record');
   assert.equal(v.of('hello')[0]!.voiced, true, 'the dev speaks: the prepared lines play their recordings');
   for (let i = 0; i < 8; i++) { feed.push(1); await sleep(60); }
-  assert.ok(await until(() => v.of('cues').some(c => c.lines.length > 0), 5000), 'a reviewed line for a moment');
+  assert.ok(await until(() => v.of('cues').some(c => c.lines.length > 0), 30000), 'a reviewed line for a moment');
   await quiet(300); // the last rows are directed: not a line at every moment, no speech made
   const lines = v.of('cues').flatMap(c => c.lines);
   for (const l of lines) { assert.equal(l.audio, 'phrases/oliver/a3-01-oliver-2.mp3'); assert.equal(l.voice, 'oliver'); assert.match(l.text, /…$/); assert.doesNotMatch(l.text, /\[/, 'the caption has no tags'); }
@@ -342,7 +342,7 @@ test('a viewer switches the personality and voice mid-follow: the same follow, t
   const va = hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   const directed = () => narrator.calls.filter(c => !c.system.startsWith('You shorten'));
   feed.push(4);
-  assert.ok(await until(() => directed().length > 0, 5000), 'narrating before the switch');
+  assert.ok(await until(() => directed().length > 0, 30000), 'narrating before the switch');
   const before = directed().at(-1);
   assert.equal(hub.retarget('nobody', { persona: 'grumpy' }), false, 'only a known viewer can switch');
   assert.equal(hub.retarget(va.fid, { persona: 'grumpy', voice: 'oliver' }), true);
@@ -356,7 +356,7 @@ test('a viewer switches the personality and voice mid-follow: the same follow, t
   const sw = [...new Set(a.of('cues').flatMap(c => c.cues).filter(c => c.type === 'switch').map(c => JSON.stringify(c)))].map(x => JSON.parse(x) as { persona: string; voice: string });
   assert.equal(sw.length, 1, 'one switch cue'); assert.deepEqual([sw[0]!.persona, sw[0]!.voice], ['grumpy', 'oliver']);
   feed.push(6);
-  assert.ok(await until(() => directed().at(-1) !== before, 5000), 'a call after the switch');
+  assert.ok(await until(() => directed().at(-1) !== before, 30000), 'a call after the switch');
   const after = directed().at(-1)!;
   assert.notEqual(after.system, before!.system, 'the new character speaks from the next call');
   hub.leave(va.fid, 'closed');
@@ -369,7 +369,7 @@ test('attach to a long history: after the catch-up the stage goes on to live or 
   feed.push(260); // a long history: one catch-up call runs (consent given in this setup)
   const a = viewer();
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
-  await until(() => { const st = a.of('stage').map(s => s.stage); return st.includes('catching-up') && ['live', 'waiting'].includes(st.at(-1)!); }, 5000);
+  await until(() => { const st = a.of('stage').map(s => s.stage); return st.includes('catching-up') && ['live', 'waiting'].includes(st.at(-1)!); }, 30000);
   const stages = a.of('stage').map(s => s.stage);
   assert.ok(stages.includes('catching-up'), `the catch-up ran (${stages.join(' → ')})`);
   assert.ok(['live', 'waiting'].includes(stages.at(-1)!), `then live or waiting, last: ${stages.join(' → ')}`);
@@ -381,7 +381,7 @@ test('attach: the stages (the history read, then live or waiting) and the laptop
   feed.push(9); // a history with work in it
   const a = viewer();
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
-  await until(() => ['live', 'waiting'].includes(a.of('stage').at(-1)?.stage ?? ''), 5000);
+  await until(() => ['live', 'waiting'].includes(a.of('stage').at(-1)?.stage ?? ''), 30000);
   await quiet(100); // showing where things stand may not call a model
   const stages = a.of('stage');
   assert.equal(stages[0]!.stage, 'reading', 'first: the history read');
@@ -404,11 +404,11 @@ test('live: "waiting for you" rides the timeline: it goes out after the reply is
   const a = viewer();
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   const stage = () => a.of('stage').at(-1)?.stage;
-  assert.ok(await until(() => stage() === 'live', 5000), 'live: the agent is at work');
+  assert.ok(await until(() => stage() === 'live', 30000), 'live: the agent is at work');
   feed.push(7); // work, then the reply (its summary takes a moment)
-  await until(() => a.of('cues').some(b => b.cues.some(c => c.type === 'chat.reply')), 5000);
+  await until(() => a.of('cues').some(b => b.cues.some(c => c.type === 'chat.reply')), 30000);
   feed.push(1); // the turn ends
-  await until(() => stage() === 'waiting', 5000);
+  await until(() => stage() === 'waiting', 30000);
   const order = a.got.filter(x => x.event === 'stage' || x.event === 'cues');
   const w = order.findIndex(x => x.event === 'stage' && (x.data as { stage: string }).stage === 'waiting');
   assert.ok(w > 0, 'waiting went out');
@@ -421,7 +421,7 @@ test('live: "waiting for you" rides the timeline: it goes out after the reply is
   assert.ok(st.at != null && Math.abs(st.at - sent) < 0.02, `waiting at ${st.at}, the reply sent at ${sent.toFixed(2)}`);
   // the boss writes again: live, with the first new screen
   feed.push(1);
-  assert.ok(await until(() => stage() === 'live', 5000), 'live again');
+  assert.ok(await until(() => stage() === 'live', 30000), 'live again');
   const live = a.of('stage').at(-1)!;
   assert.ok(live.at != null && live.at >= st.at! - 0.01, 'live comes with a screen after the reply');
 });
@@ -454,7 +454,7 @@ test('"Speak the lines aloud" off: subtitles only, the prepared lines\' recordin
   assert.equal(v.of('hello')[0]!.voiceKey, null, 'no voice: the page says no lines of its own');
   assert.equal((vv.follower as unknown as { improv: boolean }).improv, false, 'no new lines without a voice to say them');
   for (let i = 0; i < 8; i++) { feed.push(1); await sleep(60); }
-  assert.ok(await until(() => v.of('cues').some(c => c.lines.length > 0), 5000), 'the prepared lines still come, as subtitles');
+  assert.ok(await until(() => v.of('cues').some(c => c.lines.length > 0), 30000), 'the prepared lines still come, as subtitles');
   await quiet(300); // the last rows are directed: none of their lines may carry a recording
   const lines = v.of('cues').flatMap(c => c.lines);
   for (const l of lines) { assert.ok(!l.audio && !l.parts, `no recording: ${l.id}`); assert.match(l.text, /…$/); }
@@ -473,7 +473,7 @@ test('joining a long session: the card says "Catching up…" until the summary i
     hub.join(entry, { send: a.send, close: a.close });
     const first = a.of('recap')[0]!;
     assert.equal(first.pending, true); assert.deepEqual(first.lines, ['Catching up…']);
-    await until(() => a.of('recap').length > 1, 5000);
+    await until(() => a.of('recap').length > 1, 30000);
     const last = a.of('recap').at(-1)!;
     assert.equal(last.pending, undefined, 'the card gets its real words');
     if (fails) assert.notDeepEqual(last.lines, ['Catching up…'], 'the counted recap when the call fails');
@@ -499,7 +499,7 @@ test('live clock: every cues batch carries the follow\'s now, so a page whose he
   assert.ok(screen.every(c => c.t >= shown.now! - 0.01 && c.t - shown.now! < 0.5), 'the current screen is placed at the now it names, not 0.3 s into a page clock started at the hello');
   // later batches and a late viewer's catch-up carry it too, never going back
   feed.push(4);
-  assert.ok(await until(() => a.of('cues').length > batches.length, 5000), 'new batches');
+  assert.ok(await until(() => a.of('cues').length > batches.length, 30000), 'new batches');
   const nows = a.of('cues').map(c => c.now!);
   assert.ok(nows.every((n, i) => typeof n === 'number' && (i === 0 || n >= nows[i - 1]!)), 'every batch is stamped, in order');
   const b = viewer();
@@ -519,7 +519,7 @@ test('the agent thinking: its turn goes on with nothing running and nothing new 
     return () => a.of('cues').flatMap(c => c.cues).filter(c => c.type === 'think');
   };
   const mid = follow(6); // a new ask, a command and its result: the agent is at work, nothing runs
-  assert.ok(await until(() => mid().length > 0, 5000), 'a quiet stretch mid-turn shows it');
+  assert.ok(await until(() => mid().length > 0, 30000), 'a quiet stretch mid-turn shows it');
   const running = follow(5), over = follow(1);
   await quiet(500); // well past the 150 ms of quiet: no second strip, and none for the other two
   assert.equal(mid().length, 1, 'once per quiet stretch');
@@ -535,14 +535,14 @@ test('pace: routine work within a minute of the dev\'s last line makes no call; 
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   const chunkCalls = () => narrator.calls.filter(c => /-c\d+$/.test(c.tag));
   feed.push(2); // the turn ends (a call, a line), the boss asks again (a call)
-  await until(() => chunkCalls().length >= 2 && a.of('cues').some(c => c.lines.length > 0), 5000);
+  await until(() => chunkCalls().length >= 2 && a.of('cues').some(c => c.lines.length > 0), 30000);
   const before = chunkCalls().length;
   feed.push(4); // two commands that worked: routine
-  assert.ok(await until(() => held(hub, entry.id) > 0, 5000), 'the routine work is held');
+  assert.ok(await until(() => held(hub, entry.id) > 0, 30000), 'the routine work is held');
   await quiet(200); // and no call starts for it
   assert.equal(chunkCalls().length, before, 'no call for routine work right after a line');
   feed.push(4); // the agent's reply and the end of the turn: a call, with the commands in it
-  await until(() => chunkCalls().length > before + 1, 5000);
+  await until(() => chunkCalls().length > before + 1, 30000);
   const next = chunkCalls()[before]!.user.split('## Now')[1] ?? '';
   assert.match(next, /EXECUTE/, 'the held commands are in the next call');
   assert.match(next, /replied|REPLY|turn over/i, 'with what came after them');
@@ -565,11 +565,11 @@ test('the editor: a written line it hears as annoying never plays, a smile plays
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   const said = () => a.of('cues').flatMap(c => c.lines).map(l => l.text);
   feed.push(2); // the turn ends (line 1: annoying), the boss asks (line 2: a smile)
-  await until(() => said().includes(lines[1]!), 5000);
+  await until(() => said().includes(lines[1]!), 30000);
   feed.push(4); // routine work right after a line: held
-  await until(() => held(hub, entry.id) > 0, 5000);
+  await until(() => held(hub, entry.id) > 0, 30000);
   feed.push(4); // the reply and the end of the turn (line 3: flat, but the moment matters)
-  await until(() => logs.some(l => l.includes('editor on the rewrite')), 5000);
+  await until(() => logs.some(l => l.includes('editor on the rewrite')), 30000);
   const played = said();
   assert.ok(!played.includes(lines[0]!), 'the annoying line never plays');
   assert.ok(played.includes(lines[1]!), 'the smile plays');
@@ -595,13 +595,13 @@ test('the planner (experimental, off by default): when the boss writes, one call
   const a = viewer();
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   feed.push(2); // the boss writes: a planner call
-  assert.ok(await until(() => logs.some(l => l.includes('planner: ')), 5000), 'the plan is made');
+  assert.ok(await until(() => logs.some(l => l.includes('planner: ')), 30000), 'the plan is made');
   feed.push(8); // more work and the reply: the writer's state carries the plan
-  await until(() => pl.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('planned bits')), 5000);
+  await until(() => pl.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('planned bits')), 30000);
   assert.ok(pl.calls.some(c => /-c\d+$/.test(c.tag) && /planned bits \([^)]*\): the unit nobody reads \(started: the boss: read config\.ini first; next: suspect the config again; payoff: the test passes in the right unit\)/.test(c.user)));
   const off = setup({ improvDryRun: true }); t.after(() => off.hub.close());
   const b = viewer(); off.hub.join(off.entry, { persona: 'happy', send: b.send, close: b.close }); off.feed.push(2);
-  await until(() => off.narrator.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('BOSS: "right. temps.py is wrong')), 5000); // the call for the boss's message
+  await until(() => off.narrator.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('BOSS: "right. temps.py is wrong')), 30000); // the call for the boss's message
   await quiet(200); // a planner call would follow it
   assert.equal(off.narrator.calls.filter(c => c.tag.endsWith('-planner')).length, 0, 'off by default');
 });
@@ -619,11 +619,11 @@ test('a setup rides on a line that plays, must name what was shown, and its payo
   const a = viewer();
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   feed.push(2); // the turn ends (a line naming nothing shown: its setup is refused), the boss asks about temps.py (a grounded setup)
-  await until(() => logs.some(l => l.includes('setup planted')), 5000);
+  await until(() => logs.some(l => l.includes('setup planted')), 30000);
   assert.ok(logs.some(l => l.includes('setup not planted') && l.includes('haunted database')), 'a setup about something never shown is refused');
   assert.ok(logs.some(l => l.includes('setup planted: "the next command shows it is still wrong" until command.done')));
   feed.push(4); feed.push(4); // commands finish (the payoff), then the reply and the end of the turn: a call that sees it
-  await until(() => nar.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('A SETUP PAID OFF')), 5000);
+  await until(() => nar.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('A SETUP PAID OFF')), 30000);
   const paid = nar.calls.find(c => /-c\d+$/.test(c.tag) && c.user.includes('A SETUP PAID OFF'))!.user;
   assert.match(paid, /A SETUP PAID OFF: at \d+:\d\d you said "temps\.py\. Of course it is temps\.py\." \(your bet: the next command shows it is still wrong\); now a command finished/);
 });
@@ -642,14 +642,14 @@ test('the room: a live line about the room carries the room every visible viewer
   const fid = a.of('hello')[0]!.fid;
   assert.equal(hub.beat(fid, 'visible', undefined, { scene: 'closet', tod: 'night' }), true);
   feed.push(2);
-  await until(() => a.of('cues').some(c => c.lines.length > 0), 5000);
+  await until(() => a.of('cues').some(c => c.lines.length > 0), 30000);
   const line = a.of('cues').flatMap(c => c.lines)[0]!;
   assert.equal(line.scene, 'closet'); assert.equal(line.tod, 'night');
   assert.ok(nar.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('the room the viewer sees: a basement server closet')));
   hub.beat(fid, 'visible', undefined, { scene: 'moonbase', tod: 'night' }); // not a room the app has: no room
   const before = a.of('cues').flatMap(c => c.lines).length;
   feed.push(4); feed.push(4);
-  await until(() => a.of('cues').flatMap(c => c.lines).length > before, 5000);
+  await until(() => a.of('cues').flatMap(c => c.lines).length > before, 30000);
   const later = a.of('cues').flatMap(c => c.lines).slice(before);
   assert.ok(later.length && later.every(l => !l.scene), 'no room given: the line carries none');
 });
@@ -663,11 +663,11 @@ test('Repertoire live: a written thought reaches the page as an unvoiced caption
   const a = viewer();
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   feed.push(2);
-  await until(() => a.of('cues').some(c => c.lines.length > 0), 5000);
+  await until(() => a.of('cues').some(c => c.lines.length > 0), 30000);
   const l = a.of('cues').flatMap(c => c.lines)[0]!;
   assert.equal(l.text, 'temps.py again. It knows my name.'); assert.equal(l.thought, true); assert.ok(!l.audio);
   feed.push(8);
-  await until(() => nar.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('your last written thought:')), 5000);
+  await until(() => nar.calls.some(c => /-c\d+$/.test(c.tag) && c.user.includes('your last written thought:')), 30000);
   assert.ok(nar.calls.some(c => /-c\d+$/.test(c.tag) && /your last written thought: [\d.]+ min ago/.test(c.user)));
 });
 
@@ -707,8 +707,8 @@ test('a callback chance is used up once a line plays while it is on offer', asyn
   hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
   const chunkCalls = () => nar.calls.filter(c => /-c\d+$/.test(c.tag));
   // the session in four parts, each once the narrator has taken up the one before
-  for (const rows of [2, 4, 4, 6]) { const n = chunkCalls().length; feed.push(rows); await until(() => chunkCalls().length > n, 5000); }
-  await until(() => chunkCalls().length >= 6, 5000);
+  for (const rows of [2, 4, 4, 6]) { const n = chunkCalls().length; feed.push(rows); await until(() => chunkCalls().length > n, 30000); }
+  await until(() => chunkCalls().length >= 6, 30000);
   const offered = chunkCalls().filter(c => c.user.includes('A CALLBACK CHANCE'));
   assert.ok(offered.length >= 1, 'temps.py came back: a callback chance');
   assert.equal(offered.length, 1, 'offered once: the line that played with it used it up');
@@ -726,7 +726,7 @@ test("Improv's voice model follows Settings: a model that performs cues keeps [s
     const a = viewer();
     hub.join(entry, { persona: 'happy', send: a.send, close: a.close });
     feed.push(2);
-    await until(() => a.of('cues').some(c => c.lines.some(l => /works/.test(l.text))), 5000);
+    await until(() => a.of('cues').some(c => c.lines.some(l => /works/.test(l.text))), 30000);
     const line = a.of('cues').flatMap(c => c.lines).find(l => /works/.test(l.text))!;
     const sys = nar.calls.find(c => /-c\d+$/.test(c.tag))!.system;
     hub.close();

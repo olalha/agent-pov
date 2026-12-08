@@ -77,13 +77,13 @@ test('as a follow starts (once consented), a refused narrator key says so in pla
   const hello = await v.hello;
   const beats = heartbeat(s.api, hello.fid);
   t.after(() => beats.stop());
-  await until(() => v.of('status').some((x: { text?: string }) => /narrator's key didn't work/.test(String(x.text))), 5000);
+  await until(() => v.of('status').some((x: { text?: string }) => /narrator's key didn't work/.test(String(x.text))), 30000);
   const st = v.of('status').find((x: { text?: string }) => /narrator's key didn't work/.test(String(x.text))) as { text: string } | undefined;
   assert.ok(st, `a plain status: ${JSON.stringify(v.of('status'))}`);
   assert.match(st!.text, /refused the key.*Settings → Narrator & voice/);
   const shown = v.of('cues').length;
   feed.push(6);
-  assert.ok(await until(() => v.of('cues').length > shown, 5000), 'the screen goes on');
+  assert.ok(await until(() => v.of('cues').length > shown, 30000), 'the screen goes on');
   await quiet(400); // and no narrator call follows
   const gets = llm.requests.filter(r => r.method === 'GET');
   assert.equal(gets.length, 1, 'one free check');

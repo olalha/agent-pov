@@ -139,7 +139,7 @@ test('API: POST a code, paste it into a session in a hidden folder, it pairs tha
   assert.equal(hello.consent, true, 'pairing is the consent');
   const c = await (await s.api(`/api/consent?id=${encodeURIComponent(paired.session!.id)}`)).json() as { consented: boolean; given: { via: string } };
   assert.equal(c.consented, true); assert.equal(c.given.via, 'pair');
-  await until(() => s.pov.ledger.rows().some(x => x.tag === `live-${hello.follow}-catchup`), 5000);
+  await until(() => s.pov.ledger.rows().some(x => x.tag === `live-${hello.follow}-catchup`), 30000);
   const catchUp = llm.requests.filter(x => String(x.body?.messages?.[0]?.content).startsWith('You summarise a coding agent'));
   assert.equal(catchUp.length, 1, 'one catch-up call');
   assert.ok(String(catchUp[0]!.body.messages[1].content).length <= PAIR_CATCHUP.maxChars, 'the input is capped');

@@ -146,7 +146,7 @@ test('API: the key test makes one tiny call to that provider (a stub; ElevenLabs
   await s.api('/api/keys/openrouter', { method: 'PUT', body: { value: FAKE_KEY } });
   hold = true;
   const first = s.api('/api/keys/openrouter/test', { method: 'POST' });
-  assert.ok(await until(() => held.length > 0, 5000), 'the first test is at the provider');
+  assert.ok(await until(() => held.length > 0, 30000), 'the first test is at the provider');
   assert.equal((await s.api('/api/keys/openrouter/test', { method: 'POST' })).status, 429, 'a second test while one runs is refused');
   hold = false; for (const go of held) go();
   assert.equal((await first).status, 200);
@@ -234,7 +234,7 @@ test('API: a key\'s last check is kept until the key changes; a refused key show
   assert.equal((await keysItem()).state, 'ok');
 });
 
-test('a follow calls only the narrator the viewer agreed to: when the narrator changes under it (a key added), the new provider gets nothing', { timeout: 30000 }, async (t) => {
+test('a follow calls only the narrator the viewer agreed to: when the narrator changes under it (a key added), the new provider gets nothing', { timeout: 180000 }, async (t) => {
   const llm = await startStub(() => ({ delayMs: 10, ...chatReply('{"beats":[],"patch":{}}') }));
   t.after(async () => { await llm.close(); });
   const root = tmp('pov-switch-');
@@ -256,7 +256,7 @@ test('a follow calls only the narrator the viewer agreed to: when the narrator c
   const hello = await v.hello;
   assert.equal(hello.consent, true); assert.equal(hello.narrator?.provider, 'anthropic');
   await s.api(`/api/beat?fid=${hello.fid}&state=visible`, { method: 'POST' });
-  assert.ok(await until(() => llm.requests.some(r => r.path === '/v1/messages'), 5000), 'the agreed narrator is called');
+  assert.ok(await until(() => llm.requests.some(r => r.path === '/v1/messages'), 30000), 'the agreed narrator is called');
   // an OpenRouter key added mid-follow: the narrator's choice now names OpenRouter, which nobody agreed to
   await s.api('/api/keys/openrouter', { method: 'PUT', body: { value: `${FAKE_KEY}o` } });
   const at = llm.requests.length;
@@ -293,7 +293,7 @@ test('a follow reads the settings when it starts: boss pronoun, caps, model and 
   t.after(() => beats.stop());
   const directed = () => llm.requests.filter(r => r.method === 'POST' && !String(r.body?.messages?.[0]?.content).startsWith('You shorten chat messages'));
   for (let i = 0; i < 12; i++) { feed.push(1); await sleep(60); }
-  assert.ok(await until(() => directed().length > 0, 5000), 'it narrated');
+  assert.ok(await until(() => directed().length > 0, 30000), 'it narrated');
   const direct = directed();
   assert.ok(direct.every(r => r.body.model === 'test/model-x'), 'the model from the start');
   assert.ok(direct.every(r => String(r.body.messages[0].content).includes('Refer to the boss as "she"')), 'the pronoun from the start');

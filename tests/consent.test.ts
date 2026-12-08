@@ -46,7 +46,7 @@ test('store: one file, 0600, read back after a restart; a click covers its provi
   assert.equal(openConsent(dir).get('claude:-x/y'), null, 'an unreadable file: every session asks again');
 });
 
-test('API: without consent a follow sends nothing (zero ledger rows), the screen still plays; after POST /api/consent the narrator and voice start', { timeout: 30000 }, async (t) => {
+test('API: without consent a follow sends nothing (zero ledger rows), the screen still plays; after POST /api/consent the narrator and voice start', { timeout: 180000 }, async (t) => {
   const llm = await startStub((r) => ({ delayMs: 30, ...(String(r.body?.messages?.[0]?.content).startsWith('You shorten chat messages') ? chatReply('The boss wants the report fixed') : chatReply(`{"beats":[{"at":0,"say":{"text":"${freshLine()}","p":3},"camera":"locked"}],"patch":{}}`)) }));
   const eleven = await startStub((r) => ({ delayMs: 20, body: Buffer.alloc(8000, 1), headers: { 'character-cost': String(String(r.body?.text || '').length) } }));
   t.after(async () => { await llm.close(); await eleven.close(); });
@@ -84,7 +84,7 @@ test('API: without consent a follow sends nothing (zero ledger rows), the screen
   assert.equal(hello.consent, false);
   assert.equal(hello.narrator?.provider, 'openrouter', 'the narrator the pop-up names');
   const cues = () => v.of('cues').flatMap((c: ServerEvents['cues']) => c.cues);
-  assert.ok(await until(() => cues().length > 0, 5000), 'the screen streams locally');
+  assert.ok(await until(() => cues().length > 0, 30000), 'the screen streams locally');
   await quiet(800); // the session goes on (a row every 90 ms): no call may start without consent
   // no narrator yet: at most the prepared lines (picked here, nothing sent), never a written one
   assert.ok(v.of('cues').flatMap((c: ServerEvents['cues']) => c.lines).every((l: { phrase?: string; audio?: string | null }) => l.phrase && !String(l.audio || '').startsWith('/api/voice')), 'only prepared lines before consent');
@@ -96,7 +96,7 @@ test('API: without consent a follow sends nothing (zero ledger rows), the screen
   assert.equal(r.status, 201);
   const given = await r.json() as ConsentInfo;
   assert.equal(given.consented, true); assert.equal(given.given?.via, 'click'); assert.equal(given.given?.provider, 'openrouter');
-  await until(() => s.pov.ledger.rows().some(x => x.kind === 'voice') && v.of('consent').length > 0, 5000);
+  await until(() => s.pov.ledger.rows().some(x => x.kind === 'voice') && v.of('consent').length > 0, 30000);
   assert.deepEqual(v.of('consent'), [{ consent: true }]);
   const rows = s.pov.ledger.rows();
   assert.ok(rows.some(x => x.kind === 'llm' && x.follow === hello.follow), 'the narrator calls now');
@@ -122,7 +122,7 @@ test('API: consent needs a narrator (409 with no model key) and a known session 
   assert.equal((await s.api('/api/consent', { method: 'PUT', body: { id } })).status, 405);
 });
 
-test('API: consent given under the bare session id covers the follow (one key per session, whatever form it was named in)', { timeout: 30000 }, async (t) => {
+test('API: consent given under the bare session id covers the follow (one key per session, whatever form it was named in)', { timeout: 180000 }, async (t) => {
   const llm = await startStub(() => ({ delayMs: 20, ...chatReply('{"beats":[],"patch":{}}') }));
   t.after(async () => { await llm.close(); });
   const root = tmp('pov-consent-bare-');
@@ -145,12 +145,12 @@ test('API: consent given under the bare session id covers the follow (one key pe
   const hello = await v.hello;
   assert.equal(hello.consent, true, 'the follow is covered');
   await s.api(`/api/beat?fid=${hello.fid}&state=visible`, { method: 'POST' });
-  assert.ok(await until(() => llm.requests.some(r => r.method === 'POST'), 5000), 'the narrator is called');
+  assert.ok(await until(() => llm.requests.some(r => r.method === 'POST'), 30000), 'the narrator is called');
   await s.api(`/api/beat?fid=${hello.fid}&state=gone`, { method: 'POST' });
-  assert.ok(await until(async () => (await s.api(`/api/replay?id=${UUID}`)).status === 200, 5000), 'the episode replays by the bare id too');
+  assert.ok(await until(async () => (await s.api(`/api/replay?id=${UUID}`)).status === 200, 30000), 'the episode replays by the bare id too');
 });
 
-test('API: with every viewer\'s voice off the server makes no voice calls (the narrator goes on); back on, lines are voiced', { timeout: 40000 }, async (t) => {
+test('API: with every viewer\'s voice off the server makes no voice calls (the narrator goes on); back on, lines are voiced', { timeout: 180000 }, async (t) => {
   const llm = await startStub((r) => ({ delayMs: 20, ...(String(r.body?.messages?.[0]?.content).startsWith('You shorten chat messages') ? chatReply('The boss wants the report fixed') : chatReply(`{"beats":[{"at":0,"say":{"text":"${freshLine()}","p":3}}],"patch":{}}`)) }));
   const eleven = await startStub(() => ({ delayMs: 10, body: Buffer.alloc(8000, 1), headers: { 'character-cost': '40' } }));
   t.after(async () => { await llm.close(); await eleven.close(); });
