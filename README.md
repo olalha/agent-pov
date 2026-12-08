@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=W0MOZiwyV3I"><img src="docs/images/hero.webp" alt="Watch the trailer. The title screen over the rented room at night: the menu (Watch the demo, Watch my agent, Continue, Library, Scenes) beside the desk, where the laptop sits locked under the lamp"></a>
+  <a href="https://www.youtube.com/watch?v=W0MOZiwyV3I"><img src="docs/images/hero.webp" alt="Play the trailer on YouTube. The title screen over the rented room at night: the menu (Watch the demo, Watch my agent, Continue, Library, Scenes) beside the desk, where the laptop sits locked under the lamp"></a>
 </p>
 
 <p align="center">
