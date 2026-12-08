@@ -1,7 +1,8 @@
 // The end-to-end check, spending nothing: a local stub LLM (OpenRouter-shaped) and a stub ElevenLabs,
 // a recorded session fed line by line into a temp sessions folder, the real server in-process, and two
 // SSE viewers. One closes, one hides, then all go. The ledger must show no call started during a pause
-// or after a stop.
+// or after a stop. What must happen is waited for with a deadline sized for a slow, busy machine (a CI runner
+// running every test file at once); only what must NOT happen gets a fixed quiet window.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -17,7 +18,7 @@ import { tmp, feeder, sseViewer, until, quiet } from './helpers.ts';
 const UUID = '5e5e5e5e-1111-4222-8333-444444444444';
 const FAKE_LLM_KEY = 'sk-test-llm-0000-not-real', FAKE_VOICE_KEY = 'el-test-voice-0000-not-real';
 
-test('e2e: two viewers, one closes, one hides, then all go — nothing starts in a pause or after a stop', { timeout: 60000 }, async (t) => {
+test('e2e: two viewers, one closes, one hides, then all go — nothing starts in a pause or after a stop', { timeout: 180000 }, async (t) => {
   const root = tmp('pov-e2e-');
   // the stubs: an OpenRouter-shaped LLM (a narrator line per chunk, a short line per chat summary) and ElevenLabs
   // a different line each time (a repeated line would reuse its clip: content-addressed, no new call)
@@ -75,14 +76,20 @@ test('e2e: two viewers, one closes, one hides, then all go — nothing starts in
   t.after(() => clearInterval(beats));
   const calls = () => pov.ledger.rows().filter(r => r.follow === follow);
   const startedAfter = (at: number) => calls().some(r => Date.parse(r.started) > at);
-  assert.ok(await until(() => calls().length > 0, 10000), 'narrating while both watch');
+  const voicedLine = () => B.of('cues').flatMap((c: ServerEvents['cues']) => c.lines).find(l => l.audio?.startsWith('/api/voice'));
+  const WAIT = 30000; // generous: these waits end as soon as their condition holds
+  assert.ok(await until(() => calls().length > 0, WAIT), 'narrating while both watch');
   const T = { closeA: 0, hide: 0, show: 0, gone: 0 };
 
   // ---- A closes its tab: B keeps the follow alive
   A.close();
-  assert.ok(await until(async () => (await beat(helloA.fid, 'visible')) === 404, 5000), 'the server saw A leave');
+  assert.ok(await until(async () => (await beat(helloA.fid, 'visible')) === 404, WAIT), 'the server saw A leave');
   T.closeA = Date.now();
-  assert.ok(await until(() => startedAfter(T.closeA), 10000), 'a call after A left');
+  assert.ok(await until(() => startedAfter(T.closeA), WAIT), 'a call after A left');
+  // a voiced line has reached B before B hides. The first line goes narrator → editor → voice; hidden before its
+  // voice call starts, that call is (rightly) refused and the line stays a caption, and the stub's later lines read as
+  // repeats of it and are dropped: no voiced line would ever come
+  assert.ok(await until(() => !!voicedLine(), WAIT), 'a line voiced while B watches');
 
   // ---- B hides its tab: paused
   stateB = 'hidden'; assert.equal(await beat(helloB.fid, 'hidden'), 204); T.hide = Date.now();
@@ -90,8 +97,7 @@ test('e2e: two viewers, one closes, one hides, then all go — nothing starts in
 
   // ---- B comes back
   stateB = 'visible'; await beat(helloB.fid, 'visible'); T.show = Date.now();
-  const voicedLine = () => B.of('cues').flatMap((c: ServerEvents['cues']) => c.lines).find(l => l.audio?.startsWith('/api/voice'));
-  assert.ok(await until(() => startedAfter(T.show) && !!voicedLine(), 10000), 'narrating again, a line voiced');
+  assert.ok(await until(() => startedAfter(T.show), WAIT), 'narrating again after B came back');
   const voiced = voicedLine();
   const clip = await fetch(`${base}${voiced!.audio}`, { headers });
   assert.equal(clip.status, 200); assert.equal(clip.headers.get('content-type'), 'audio/mpeg');
@@ -99,8 +105,11 @@ test('e2e: two viewers, one closes, one hides, then all go — nothing starts in
   // ---- all go
   clearInterval(beats);
   assert.equal(await beat(helloB.fid, 'gone'), 204); T.gone = Date.now();
-  await until(() => B.of('stopped').length > 0, 5000);
-  await quiet(500); // calls in flight at the stop finish and are logged; none may start
+  assert.ok(await until(() => B.of('stopped').length > 0, WAIT), 'B was told the follow stopped');
+  // calls in flight at the stop finish and are logged (every paid request the stubs saw has its ledger row)...
+  const paidNow = () => llm.requests.filter(r => r.method === 'POST').length + eleven.requests.filter(r => r.method === 'POST').length;
+  assert.ok(await until(() => calls().length >= paidNow(), WAIT), 'calls in flight at the stop are logged');
+  await quiet(500); // ...and none may start after it
   assert.deepEqual(B.of('stopped'), [{ reason: 'gone' }]);
   assert.equal(await beat(helloB.fid, 'visible'), 404, 'a stopped viewer is gone');
 
