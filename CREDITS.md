@@ -133,7 +133,7 @@ THE SOFTWARE.
 |---|---|---|---|
 | `web/assets/thumbs/*.jpg` | rendered from each scene | own work | the scenes' thumbnails |
 | `web/assets/env/skyscraper-*.png` | baked from the skyscraper scene (`web/tools/bake-env.ts`) | own work | the high-rise's sky and city reflections, one per time of day |
-| `docs/images/*.png` | screenshots of the app | own work | the README's pictures |
+| `docs/images/*` | screenshots of the app | own work | the README's pictures |
 
 ## Fonts
 

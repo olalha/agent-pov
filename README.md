@@ -2,18 +2,27 @@
 
 <p align="center"><b>Watch your coding agent work, from the chair.</b></p>
 
+<!-- PLACEHOLDER: replace both YOUTUBE_LINK below (the button and the picture) with the trailer's YouTube address once it is uploaded -->
 <p align="center">
-  <a href="https://github.com/olalha/agent-pov/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/olalha/agent-pov/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/olalha/agent-pov/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/olalha/agent-pov"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="YOUTUBE_LINK"><img alt="▶ Watch the trailer (1 min)" src="https://img.shields.io/badge/Watch_the_trailer-1_min-c4302b?style=for-the-badge&logo=youtube&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <img src="docs/images/room.png" alt="The rented room at night: the dev's laptop shows the boss's messages, and the dev's line runs as a subtitle">
+  <a href="YOUTUBE_LINK"><img src="docs/images/hero.webp" alt="Watch the trailer. The title screen over the rented room at night: the menu (Watch the demo, Watch my agent, Continue, Library, Scenes) beside the desk, where the laptop sits locked under the lamp"></a>
+</p>
+
+<p align="center">
+  Or download the trailer (720p or 1080p) from the <a href="https://github.com/olalha/agent-pov/releases/tag/v1.0.0">1.0.0 release</a>.
 </p>
 
 <p align="center">
   Claude Code · Codex · OpenCode &nbsp;·&nbsp; seven scenes &nbsp;·&nbsp; two personalities, two voices &nbsp;·&nbsp; runs on your machine
+</p>
+
+<p align="center">
+  <a href="https://github.com/olalha/agent-pov/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/olalha/agent-pov/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/olalha/agent-pov/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/olalha/agent-pov"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
 agent-pov turns a coding agent's session into a small film. A developer sits at a laptop in a room; the laptop
@@ -21,13 +30,9 @@ shows what your agent is doing (files, edits, the terminal, tests going red and 
 developer reacts out loud, and the camera is their eyes. Follow a session live while the agent works, or replay
 it later.
 
-<!-- PLACEHOLDER: replace YOUTUBE_LINK with the trailer's YouTube address once it is uploaded -->
-**▶ [Watch the trailer](YOUTUBE_LINK)** (one minute), or download it from the
-[1.0.0 release](https://github.com/olalha/agent-pov/releases/tag/v1.0.0) (720p and 1080p).
-
 <p>
-  <img src="docs/images/laptop.png" width="49%" alt="Close on the laptop: the boss says thank you; the subtitle reads: Huh. A thank-you. Somebody write that down.">
-  <img src="docs/images/menu.png" width="49%" alt="The title screen in the space station: Watch the demo, Watch my agent, Library, Scenes">
+  <img src="docs/images/laptop.webp" width="49%" alt="Close on the laptop: the boss says thank you; the subtitle reads: Huh. A thank-you. Somebody write that down.">
+  <img src="docs/images/menu.webp" width="49%" alt="The title screen in the space station: the menu (Watch the demo, Watch my agent, Library, Scenes) beside the desk, with the laptop locked under a porthole">
 </p>
 
 A personal project. It runs on the machine where your agents run; developed on Linux, with the page
