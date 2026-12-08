@@ -1,0 +1,56 @@
+{
+ "afterhours": [
+  "afterhours_flicker",
+  "afterhours_relay",
+  "afterhours_vacuum",
+  "steps_door"
+ ],
+ "closet": [
+  "closet_fans",
+  "closet_knock",
+  "closet_plink",
+  "closet_rat",
+  "closet_steps"
+ ],
+ "coworking": [
+  "bottle_pop",
+  "dog_bark",
+  "dog_sniff",
+  "espresso_hiss",
+  "gong",
+  "handbell",
+  "muffled_voice"
+ ],
+ "nightshift": [
+  "rain_gust",
+  "steps_door",
+  "upstairs"
+ ],
+ "openplan": [
+  "huddle_ring",
+  "lift_ding",
+  "microwave_beep",
+  "pingpong_bounce",
+  "robot_roll",
+  "standup_murmur",
+  "steps_door"
+ ],
+ "orbital": [
+  "orbital_beep",
+  "orbital_chime",
+  "orbital_squelch",
+  "orbital_sunrise",
+  "orbital_thunk",
+  "orbital_velcro"
+ ],
+ "skyscraper": [
+  "blinds_motor",
+  "espresso_hiss",
+  "glass_tap",
+  "helicopter_pass",
+  "lift_ding",
+  "muffled_voice",
+  "pigeon_flutter",
+  "squeegee"
+ ]
+}

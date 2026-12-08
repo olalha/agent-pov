@@ -1,0 +1,53 @@
+{
+  "name": "agent-pov",
+  "version": "1.0.0",
+  "description": "Follow a coding agent's session as the point of view of a developer at a laptop: the screen, a narrator and a camera.",
+  "license": "MIT",
+  "author": "olalha",
+  "homepage": "https://github.com/olalha/agent-pov#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olalha/agent-pov.git"
+  },
+  "bugs": {
+    "url": "https://github.com/olalha/agent-pov/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "opencode",
+    "coding-agent",
+    "three.js",
+    "narrator",
+    "visualisation"
+  ],
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agent-pov": "bin/agent-pov.js"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "web/dist/",
+    "web/assets/audio/",
+    "README.md",
+    "LICENSE",
+    "CREDITS.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc --noEmit",
+    "start": "node src/server/main.ts",
+    "e2e": "node --test --test-reporter=spec tests/e2e.test.ts",
+    "build": "node tools/build.ts",
+    "prepack": "node tools/build.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}

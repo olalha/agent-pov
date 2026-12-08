@@ -1,0 +1,10 @@
+node_modules/
+# runtime data and machine-specific notes never go in git
+data/
+local/
+*.local.*
+.env
+.env.*
+*.log
+dist/
+review/

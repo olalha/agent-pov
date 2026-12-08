@@ -1,0 +1,984 @@
+{
+ "a1-01": {
+  "use": "Developer pauses to consider something on screen"
+ },
+ "a1-02": {
+  "use": "Developer is inspecting output or code closely"
+ },
+ "a1-03": {
+  "use": "Developer is steadying themselves after a moment"
+ },
+ "a1-04": {
+  "use": "Developer notices something that interrupts their train of thought",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a1-05": {
+  "use": "Developer sees something odd on screen",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a1-06": {
+  "use": "Developer spots something unfamiliar appear",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a1-07": {
+  "use": "Developer is reasoning through code logic step by step"
+ },
+ "a1-08": {
+  "use": "Developer is trying to slow down and process"
+ },
+ "a1-09": {
+  "use": "Developer is baffled by what is displayed",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a1-10": {
+  "use": "Developer finds something worth noting"
+ },
+ "a2-01": {
+  "use": "Developer is beginning a task or run"
+ },
+ "a2-02": {
+  "use": "Developer is committing to starting the work"
+ },
+ "a2-03": {
+  "use": "Developer is hoping the run succeeds"
+ },
+ "a2-04": {
+  "use": "Developer is optimistic about the upcoming attempt"
+ },
+ "a2-05": {
+  "use": "Developer is excited to kick off the process"
+ },
+ "a2-06": {
+  "use": "Retrying after an earlier attempt failed.",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a2-07": {
+  "use": "Developer is settling in to begin work"
+ },
+ "a2-08": {
+  "use": "Developer is about to observe the outcome"
+ },
+ "a3-01": {
+  "use": "Yet another message from the boss, after earlier asks.",
+  "needs": [
+   "prior-ask"
+  ]
+ },
+ "a3-02": {
+  "use": "Developer is exasperated by the boss's message",
+  "needs": [
+   "prior-ask"
+  ]
+ },
+ "a3-03": {
+  "use": "Developer resignedly accepts the boss's request",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a3-04": {
+  "use": "The boss has just asked for something (a task or a change): the dev takes it on. Not for thanks or a sign-off: nothing to take on.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a3-05": {
+  "use": "Developer is annoyed at another boss request",
+  "needs": [
+   "prior-ask",
+   "an-ask"
+  ]
+ },
+ "a3-06": {
+  "use": "Developer is about to check what boss wants",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a3-07": {
+  "use": "Developer notes the boss's message without enthusiasm"
+ },
+ "a3-08": {
+  "use": "Boss just gave an instruction the dev must follow.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a3-09": {
+  "use": "Boss just asked for something annoying or unwanted.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a4-01": {
+  "use": "Dev is waiting for the agent to finish something."
+ },
+ "a4-02": {
+  "use": "Dev has been waiting and the agent is slow."
+ },
+ "a4-03": {
+  "use": "Agent has been running longer than expected."
+ },
+ "a4-04": {
+  "use": "Dev has waited long enough to lose patience."
+ },
+ "a4-06": {
+  "use": "Agent appears close to finishing its task."
+ },
+ "a4-08": {
+  "use": "Agent has been running with no visible output for a while."
+ },
+ "a4-09": {
+  "use": "Dev is idly waiting for a task to finish"
+ },
+ "a4-10": {
+  "use": "Tests are running and dev is waiting on results"
+ },
+ "a4-11": {
+  "use": "Dev is waiting impatiently for a result to appear"
+ },
+ "a5-01": {
+  "use": "Something just started working after effort."
+ },
+ "a5-02": {
+  "use": "A result just came out looking good."
+ },
+ "a5-03": {
+  "use": "Output just improved after a rough patch."
+ },
+ "a5-05": {
+  "use": "Something just succeeded or worked as hoped."
+ },
+ "a5-06": {
+  "use": "A test, command or build just passed acceptably."
+ },
+ "a5-07": {
+  "use": "Something impressive just appeared on screen."
+ },
+ "a5-08": {
+  "use": "One task just finished, more remain."
+ },
+ "a5-09": {
+  "use": "Something just worked, grudgingly"
+ },
+ "a5-11": {
+  "use": "A check just passed; dev moves on"
+ },
+ "a6-01": {
+  "use": "The end of a long struggle: a pass after repeated failures, never after a routine tweak.",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a6-03": {
+  "use": "Code that failed again and again finally runs: after repeated failures.",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a6-04": {
+  "use": "A big win after a real struggle: after repeated failures.",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a6-06": {
+  "use": "A tense or difficult situation just resolved well."
+ },
+ "a6-07": {
+  "use": "The dev's own clever solution just worked brilliantly."
+ },
+ "a7-01": {
+  "use": "The same failure again, after an earlier one this episode.",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a7-02": {
+  "use": "A result just came back wrong or failing."
+ },
+ "a7-03": {
+  "use": "Right after the dev's own change made something fail.",
+  "needs": [
+   "own-change"
+  ]
+ },
+ "a7-04": {
+  "use": "Something just failed in a confusing way."
+ },
+ "a7-05": {
+  "use": "An outcome just came out wrong or problematic."
+ },
+ "a7-07": {
+  "use": "A failure just occurred, and the dev sarcastically calls it brilliant."
+ },
+ "a7-08": {
+  "use": "An approach just failed, so the dev must restart from scratch."
+ },
+ "a7-09": {
+  "use": "A setback just happened; dev reacts sarcastically"
+ },
+ "a7-10": {
+  "use": "A setback just happened; dev reacts with bitter sarcasm"
+ },
+ "a7-11": {
+  "use": "A vague, uninformative error message just appeared on screen",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a7-12": {
+  "use": "Something buggy or odd happened that could be passed off as intended",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a8-01": {
+  "use": "Something just went wrong and the dev swears under their breath."
+ },
+ "a8-01c": {
+  "use": "Something just went wrong and the dev swears mildly under their breath."
+ },
+ "a8-02": {
+  "use": "A sudden failure or mistake just happened, prompting a sharp curse."
+ },
+ "a8-02c": {
+  "use": "A sudden failure or mistake just happened, prompting a mild exclamation."
+ },
+ "a8-03": {
+  "use": "Something frustrating just happened, and the dev starts a curse."
+ },
+ "a8-03c": {
+  "use": "Something frustrating just happened, and the dev groans in exasperation."
+ },
+ "a8-04": {
+  "use": "A repeated or predictable failure just occurred, prompting exasperation."
+ },
+ "a8-04c": {
+  "use": "A repeated or predictable failure just occurred, prompting clean exasperation."
+ },
+ "a8-05": {
+  "use": "A serious failure just happened, escalating the dev's cursing."
+ },
+ "a8-05c": {
+  "use": "A serious failure just happened, escalating the dev's clean frustration."
+ },
+ "a8-06": {
+  "use": "Something annoying just happened and the dev mutters a curse."
+ },
+ "a8-06c": {
+  "use": "Something annoying just happened and the dev mutters a mild curse."
+ },
+ "a8-07": {
+  "use": "Something shocking or inexplicable just appeared on screen.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a8-07c": {
+  "use": "Something shocking or inexplicable just appeared on screen.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a8-08c": {
+  "use": "A predictable or tiresome problem just occurred, prompting a mild groan."
+ },
+ "a8-11": {
+  "use": "Something just went badly wrong, causing panic"
+ },
+ "a8-11c": {
+  "use": "Something just went badly wrong, causing panic"
+ },
+ "a8-13c": {
+  "use": "Something frustrating or bad just happened on screen"
+ },
+ "a8-14": {
+  "use": "Something outrageous or disappointing just happened, causing disbelief"
+ },
+ "a8-14c": {
+  "use": "Something outrageous or disappointing just happened, causing disbelief"
+ },
+ "a8-15": {
+  "use": "The code or tool just misbehaved or failed"
+ },
+ "a8-15c": {
+  "use": "The code or tool just misbehaved or failed"
+ },
+ "a8-16c": {
+  "use": "Something just failed or went wrong, causing anger"
+ },
+ "a8-17": {
+  "use": "Something startling just appeared on screen",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a8-17c": {
+  "use": "Something startling just appeared on screen",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a8-18": {
+  "use": "Things have gone wrong, leaving the dev weary and defeated"
+ },
+ "a8-18c": {
+  "use": "Things have gone wrong, leaving the dev weary and defeated"
+ },
+ "a8-19": {
+  "use": "Something strange and new just showed up on screen",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a8-19c": {
+  "use": "Something strange and new just showed up on screen",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a8-20": {
+  "use": "Something annoying just happened, causing angry exasperation"
+ },
+ "a8-20c": {
+  "use": "Something annoying just happened, causing angry exasperation"
+ },
+ "a8-21": {
+  "use": "A minor failure or annoyance just occurred"
+ },
+ "a8-21c": {
+  "use": "A minor failure or annoyance just occurred"
+ },
+ "a8-22": {
+  "use": "Something just broke, causing rising panic"
+ },
+ "a8-22c": {
+  "use": "Something just broke, causing rising panic"
+ },
+ "a8-23": {
+  "use": "A failure occurred, met with resigned acceptance"
+ },
+ "a8-23c": {
+  "use": "Something just went mildly wrong or disappointing"
+ },
+ "a9-01": {
+  "use": "The same failure has happened yet again, causing a full outburst."
+ },
+ "a9-02": {
+  "use": "The dev's own work was just broken or undone (a failed fix, or the boss reverting it).",
+  "needs": [
+   "own-change"
+  ]
+ },
+ "a9-02c": {
+  "use": "The dev's own work was just broken or undone (a failed fix, or the boss reverting it).",
+  "needs": [
+   "own-change"
+  ]
+ },
+ "a9-03": {
+  "use": "A failure just happened, the dev quits dramatically, then immediately recants."
+ },
+ "a9-04": {
+  "use": "Something frustrating just happened, prompting an escalating outburst."
+ },
+ "a9-05": {
+  "use": "Something completely nonsensical just appeared on screen, causing outrage.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a9-05c": {
+  "use": "Something completely nonsensical just appeared on screen, causing clean outrage.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a9-06": {
+  "use": "A failure just happened, the dev rages, then forces themselves to calm down."
+ },
+ "a9-06c": {
+  "use": "The dev just hit a breaking point and then regains composure."
+ },
+ "a9-07": {
+  "use": "It has broken more than once already.",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a9-08": {
+  "use": "Something just went badly wrong; dev tries to stay calm"
+ },
+ "a9-09": {
+  "use": "Something broke in a strange, never-seen-before way",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a9-10": {
+  "use": "Agent just did something baffling; dev reins in panic",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a9-11": {
+  "use": "Screen is full of red errors or failures"
+ },
+ "a9-12": {
+  "use": "The same failure has happened yet again",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a9-12c": {
+  "use": "The same failure has happened yet again (clean)",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a9-13": {
+  "use": "Dev is fed up after a frustrating failure"
+ },
+ "a9-13c": {
+  "use": "Dev is fed up after a frustrating failure (clean)"
+ },
+ "a9-14": {
+  "use": "Dev tries to stay calm, then a failure lands"
+ },
+ "a9-14c": {
+  "use": "Dev tries to stay calm, then a failure lands (clean)"
+ },
+ "a9-15": {
+  "use": "Dev has hit a breaking point with the tech"
+ },
+ "a9-16": {
+  "use": "Agent just made an inexplicable, bad choice",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a9-17": {
+  "use": "Agent's code just failed and the dev snaps"
+ },
+ "a9-17c": {
+  "use": "Agent's code just failed and the dev snaps"
+ },
+ "a9-18": {
+  "use": "A sudden bad failure; dev explodes, then composes themselves"
+ },
+ "a9-18c": {
+  "use": "A sudden bad failure; dev explodes, then composes themselves"
+ },
+ "a9-19": {
+  "use": "Things have failed repeatedly; dev vents, then resigns",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a9-19c": {
+  "use": "Things have failed repeatedly; dev vents, then resigns",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a9-20": {
+  "use": "It has already broken several times; dev threatens meltdown",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a9-20c": {
+  "use": "It has already broken several times; dev threatens meltdown",
+  "needs": [
+   "prior-fail"
+  ]
+ },
+ "a9-21": {
+  "use": "A sudden failure; dev screams, then feigns calm"
+ },
+ "a9-21c": {
+  "use": "A sudden failure; dev screams, then feigns calm"
+ },
+ "a9-22": {
+  "use": "Everything on screen just visibly broke; sarcastic reaction"
+ },
+ "a9-22c": {
+  "use": "Everything on screen just visibly broke; sarcastic reaction"
+ },
+ "a9-23": {
+  "use": "Something just went absurdly wrong; dev is incredulous"
+ },
+ "a9-23c": {
+  "use": "Something just went absurdly wrong; dev is incredulous"
+ },
+ "a10-01": {
+  "use": "Something surprising just appeared on screen.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a10-02": {
+  "use": "Something happened that the dev cannot explain.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a10-03": {
+  "use": "A result contradicts the dev's expectations.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a10-04": {
+  "use": "Something worked despite the dev expecting it to fail.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a10-05": {
+  "use": "The dev is confused by a sudden change.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a10-06": {
+  "use": "A shocking result just appeared on screen.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a10-07": {
+  "use": "Something odd or surprising just occurred.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a10-08": {
+  "use": "The dev notices a new behaviour that was not there before.",
+  "needs": [
+   "unexpected"
+  ]
+ },
+ "a11-01": {
+  "use": "The dev decides to hand off the current problem to someone else."
+ },
+ "a11-02": {
+  "use": "Handing a task to a colleague, as it starts."
+ },
+ "a11-03": {
+  "use": "Handing a task to a colleague, as it starts."
+ },
+ "a11-05": {
+  "use": "The dev is passing the task to someone else."
+ },
+ "a11-07": {
+  "use": "The dev suggests getting help from others."
+ },
+ "a12-03": {
+  "use": "The dev is about to review what a colleague discovered."
+ },
+ "a12-04": {
+  "use": "A colleague returned with results faster than expected."
+ },
+ "a12-05": {
+  "use": "A colleague has just come back after being away."
+ },
+ "a12-07": {
+  "use": "A colleague returned with their work and left breakage"
+ },
+ "a12-08": {
+  "use": "A colleague finally returned after a long delay"
+ },
+ "a12-09": {
+  "use": "A colleague has claimed their work is finished"
+ },
+ "a13-02": {
+  "use": "The dev is shocked by the poor quality of some code."
+ },
+ "a13-05": {
+  "use": "The dev is about to search for information."
+ },
+ "a13-06": {
+  "use": "The dev is about to read an error message carefully."
+ },
+ "a13-08": {
+  "use": "The dev hopes someone online has solved this problem."
+ },
+ "a13-09": {
+  "use": "Dev just opened an old, messy codebase to explore (profane version)"
+ },
+ "a13-09c": {
+  "use": "Dev just opened an old, messy codebase to explore (clean version)"
+ },
+ "a14-01": {
+  "use": "The dev is about to run the test, command or build suite."
+ },
+ "a14-02": {
+  "use": "The dev is about to check if the code works."
+ },
+ "a14-03": {
+  "use": "The dev is about to see the result of a critical test, command or build."
+ },
+ "a14-04": {
+  "use": "A test, command or build suite is about to be run and the outcome is uncertain."
+ },
+ "a14-05": {
+  "use": "The developer is about to run test, command or build and hopes they pass."
+ },
+ "a14-07": {
+  "use": "test, command or build are about to be run, with a hint of foreboding."
+ },
+ "a14-08": {
+  "use": "Dev is about to run the tests"
+ },
+ "a14-09": {
+  "use": "Dev is about to run tests, expecting failure"
+ },
+ "a14-10": {
+  "use": "Dev is about to run tests, expecting them to fail"
+ },
+ "a15-01": {
+  "use": "The boss has just given an instruction or request.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a15-02": {
+  "use": "The boss has made a decision or given an order.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a15-05": {
+  "use": "The boss has just proposed a task the developer dislikes.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a15-06": {
+  "use": "The boss has insisted on a particular approach.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a15-07": {
+  "use": "The boss has suggested something that the developer doubts.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a15-08": {
+  "use": "The boss has given a new task or command.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a15-09": {
+  "use": "The boss has issued a directive that must be followed.",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a15-10": {
+  "use": "A new small change after earlier ones from the boss.",
+  "needs": [
+   "prior-ask",
+   "an-ask"
+  ]
+ },
+ "a15-11": {
+  "use": "The boss has given an order that the developer reluctantly accepts.",
+  "needs": [
+   "prior-ask",
+   "an-ask"
+  ]
+ },
+ "a15-13": {
+  "use": "Boss requested a sweeping change after earlier changes already made",
+  "needs": [
+   "prior-ask",
+   "an-ask"
+  ]
+ },
+ "a15-14": {
+  "use": "Boss framed latest request as small, but it looks bigger",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a16-01": {
+  "use": "The developer has lost track after an interruption."
+ },
+ "a16-02": {
+  "use": "The developer is tired and wants a coffee; not just after a sip from the mug.",
+  "needs": [
+   "no-drink"
+  ]
+ },
+ "a16-03": {
+  "use": "The developer is expressing regret about their career choice."
+ },
+ "a16-04": {
+  "use": "The developer is feeling fatigued and wants to pause working."
+ },
+ "a16-05": {
+  "use": "The developer is experiencing physical discomfort from sitting."
+ },
+ "a16-06": {
+  "use": "The developer is about to stretch after sitting for a while."
+ },
+ "a16-07": {
+  "use": "The developer is being sarcastic about their current situation."
+ },
+ "a16-08": {
+  "use": "The developer realises they should drink some water; not just after a drink.",
+  "needs": [
+   "no-drink"
+  ]
+ },
+ "a16-09": {
+  "use": "The developer is planning to take a break soon."
+ },
+ "a16-10": {
+  "use": "Idle moment; dev reflects wryly on career choices"
+ },
+ "a16-11": {
+  "use": "Idle moment; dev daydreams about a different career"
+ },
+ "a16-12": {
+  "use": "Idle moment; dev envies someone with a simpler life"
+ },
+ "a16-13": {
+  "use": "Idle moment; dev jokes about basic skills despite experience"
+ },
+ "a16-14": {
+  "use": "Idle moment; dev grumbles about their life and job"
+ },
+ "a16-15": {
+  "use": "Idle moment; dev has been drinking lots of coffee"
+ },
+ "a16-16": {
+  "use": "Idle moment; dev laments lost hobbies and sleep"
+ },
+ "a16-17": {
+  "use": "Idle moment; dev fantasises about retirement then doubts it"
+ },
+ "a16-18": {
+  "use": "Idle moment; dev compares own lot to plants and cats"
+ },
+ "a16-19": {
+  "use": "Idle moment; dev apologises after a rant or sigh, weary"
+ },
+ "a16-20": {
+  "use": "Idle moment; dev feels content watching work go smoothly"
+ },
+ "a16-21": {
+  "use": "A note to self: drink water, get outside; not just after a drink.",
+  "needs": [
+   "no-drink"
+  ]
+ },
+ "a16-22": {
+  "use": "Idle moment; dev feels content, things going fine"
+ },
+ "a17-01": {
+  "use": "The developer is expressing frustration or disgust."
+ },
+ "a17-02": {
+  "use": "The developer is expressing dismissiveness or amusement."
+ },
+ "a17-03": {
+  "use": "The developer is sighing or exhaling heavily."
+ },
+ "a17-04": {
+  "use": "The developer is exhaling audibly, perhaps in relief or exasperation."
+ },
+ "a17-05": {
+  "use": "A soft chuckle at something mildly amusing just happened."
+ },
+ "a17-06": {
+  "use": "A short laugh at something funny just occurred."
+ },
+ "a17-07": {
+  "use": "Humming tunelessly while waiting or thinking."
+ },
+ "a17-09": {
+  "use": "A pained grunt at a minor mishap or bad news."
+ },
+ "a17-10": {
+  "use": "A sigh of relief after tension or effort."
+ },
+ "a17-11": {
+  "use": "A neutral acknowledging sound in response to something."
+ },
+ "a17-12": {
+  "use": "A puzzled sound at something mildly curious."
+ },
+ "a18-01": {
+  "use": "Someone unexpected has just appeared or been heard."
+ },
+ "a18-02": {
+  "use": "Someone is trying to interrupt while the dev is busy."
+ },
+ "a18-04": {
+  "use": "An awkward greeting to someone just noticed nearby."
+ },
+ "a18-05": {
+  "use": "An intruder or pest has just entered the room."
+ },
+ "a18-07": {
+  "use": "A moment of comfort after something unpleasant passed."
+ },
+ "a18-09": {
+  "use": "Polite attempt to get attention or interrupt."
+ },
+ "a18-10": {
+  "use": "A crude remark after releasing gas or similar."
+ },
+ "a18-11": {
+  "use": "Hoping nobody noticed an embarrassing sound or act."
+ },
+ "a18-12": {
+  "use": "Trying to change the subject after an awkward moment."
+ },
+ "a18-14": {
+  "use": "Calling out to voice-controlled lights that just misbehaved."
+ },
+ "a18-15": {
+  "use": "The robot vacuum is about to start its run."
+ },
+ "a18-16": {
+  "use": "Neighbours upstairs are making disruptive noise."
+ },
+ "a18-17": {
+  "use": "Addressing an animal or person who just appeared."
+ },
+ "a18-18": {
+  "use": "Frustration at an annoying interruption or mishap."
+ },
+ "a18-18c": {
+  "use": "Exasperation at something tedious happening again."
+ },
+ "a19-01": {
+  "use": "Boss just thanked or praised the dev, unexpectedly"
+ },
+ "a19-02": {
+  "use": "Boss just thanked the dev, which is rare"
+ },
+ "a19-03": {
+  "use": "Boss just thanked or praised the dev's work"
+ },
+ "a19-04": {
+  "use": "Boss just gave thanks or praise, unusual for them"
+ },
+ "a19-05": {
+  "use": "Boss just thanked or complimented the dev's work"
+ },
+ "a19-06": {
+  "use": "Boss just sincerely thanked or praised the dev"
+ },
+ "a19-07": {
+  "use": "Boss thanked the dev after a correct result"
+ },
+ "a19-08": {
+  "use": "Boss praised the result after the work succeeded"
+ },
+ "a19-09": {
+  "use": "Boss just gave heartfelt thanks or praise"
+ },
+ "a21-01": {
+  "use": "Boss just asked for a tiny two-pixel adjustment",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-02": {
+  "use": "Boss asked for a change too small to see",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-03": {
+  "use": "Boss asked to shift something two pixels left",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-04": {
+  "use": "Boss asked to move something the dev considers already centred",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-05": {
+  "use": "Boss requested a change too tiny to notice",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-06": {
+  "use": "Boss just asked for a two-pixel change, surprising the dev",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-07": {
+  "use": "Boss asked for a two-pixel tweak, dev grudgingly impressed",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-08": {
+  "use": "Boss asked to move something two pixels left",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a21-09": {
+  "use": "Boss made a very precise small-pixel request",
+  "needs": [
+   "an-ask"
+  ]
+ },
+ "a22-01": {
+  "use": "The work was just shipped to production"
+ },
+ "a22-02": {
+  "use": "Just shipped, with the boss known to ask for more",
+  "needs": [
+   "prior-ask"
+  ]
+ },
+ "a22-03": {
+  "use": "The work has just been finished and shipped"
+ },
+ "a22-04": {
+  "use": "Boss just said to ship it"
+ },
+ "a22-05": {
+  "use": "The dev just pushed the final release"
+ },
+ "a22-06": {
+  "use": "The release just went out successfully"
+ },
+ "a22-07": {
+  "use": "The release just went live after team effort"
+ },
+ "a22-08": {
+  "use": "Work finished successfully and the session is wrapping up"
+ },
+ "a22-09": {
+  "use": "Task is complete and the session is ending"
+ }
+}

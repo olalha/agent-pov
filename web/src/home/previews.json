@@ -1,0 +1,46 @@
+{
+ "_about": "Pick the dev: each personality's blurb ('blurbSwearing' replaces it while Swearing is on or bleeped, so the blurb never promises what the setting takes away), and the sample lines under Hear it: each personality's signature lines first, in this order (lines that show who they are), then any line of the standalone categories, which need no moment before them.",
+ "personas": {
+  "grumpy": {
+   "name": "Grumpy",
+   "blurb": "Expressive, sharp, a bit bleak. Crashes out when things break.",
+   "blurbSwearing": "Expressive, sharp, a bit bleak. Swears, and crashes out when things break."
+  },
+  "happy": {
+   "name": "Happy",
+   "blurb": "Upbeat to a fault. Spins every disaster into good news.",
+   "blurbSwearing": "Upbeat to a fault. Spins every disaster into good news; the odd swear slips out."
+  }
+ },
+ "signatures": {
+  "happy": [
+   "a9-11",
+   "a9-09",
+   "a4-10",
+   "a16-22",
+   "a9-10"
+  ],
+  "grumpy": [
+   "a8-19",
+   "a9-03",
+   "a14-10",
+   "a16-10",
+   "a5-09"
+  ]
+ },
+ "standalone": [
+  "A2",
+  "A4",
+  "A5",
+  "A6",
+  "A7",
+  "A8",
+  "A9",
+  "A10",
+  "A13",
+  "A14",
+  "A15",
+  "A16",
+  "A22"
+ ]
+}

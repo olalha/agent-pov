@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07060b">
+<link rel="icon" href="data:,">
+<title>agent-pov</title>
+<!-- the page's own dark before its stylesheet and code arrive: never a white flash; a calm line says it is loading
+     (main.ts takes it away once the room is up), and after a while that it is taking long -->
+<style>html, body { margin: 0; background: #07060b; color: #e9e4d8; }
+#boot { position: fixed; left: 0; right: 0; bottom: 18%; text-align: center; font: 14px/1.6 ui-monospace, Menlo, Consolas, monospace; color: #a9a294; letter-spacing: .04em; pointer-events: none; }
+#boot b { font-weight: normal; animation: boot-pulse 1.6s ease-in-out infinite; }
+#boot small { display: block; margin-top: 6px; font-size: 12px; opacity: 0; animation: boot-late .4s 20s forwards; }
+@keyframes boot-pulse { 50% { opacity: .35; } }
+@keyframes boot-late { to { opacity: .8; } }
+@media (prefers-reduced-motion: reduce) { #boot b { animation: none; } }</style>
+</head>
+<body class="mode-replay">
+<p id="boot" role="status"><b>agent-pov · waking the dev…</b><small>Still loading: a slow connection, or the server has stopped.</small></p>
+<div id="app"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

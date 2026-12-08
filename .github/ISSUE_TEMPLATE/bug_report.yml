@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in agent-pov doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. Screenshots or a short screen recording help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: agent-pov version
+      description: The release you run, or the version in package.json.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: setup
+    attributes:
+      label: How you run it
+      options:
+        - From the source (npm start)
+        - Docker (compose.yml)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: The agent you follow
+      options:
+        - Claude Code
+        - Codex
+        - OpenCode
+        - Not agent-related (the demo, the page)
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Firefox 150 on a laptop, Safari on an iPhone…
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The server's output, trimmed to the relevant part. Remove anything private (paths, keys, session content).
+      render: text

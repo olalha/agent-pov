@@ -1,0 +1,5925 @@
+{
+ "categories": [
+  {
+   "id": "A1",
+   "title": "Thinking",
+   "moments": [
+    "read"
+   ]
+  },
+  {
+   "id": "A2",
+   "title": "Starting something",
+   "moments": [
+    "start"
+   ]
+  },
+  {
+   "id": "A3",
+   "title": "Reacting to the boss's message",
+   "moments": [
+    "boss.message"
+   ]
+  },
+  {
+   "id": "A4",
+   "title": "Waiting",
+   "moments": [
+    "running"
+   ]
+  },
+  {
+   "id": "A5",
+   "title": "Small wins",
+   "moments": [
+    "test.pass",
+    "done"
+   ]
+  },
+  {
+   "id": "A6",
+   "title": "Big wins and relief",
+   "moments": [
+    "test.fixed"
+   ]
+  },
+  {
+   "id": "A7",
+   "title": "Setbacks",
+   "moments": [
+    "test.fail",
+    "error"
+   ]
+  },
+  {
+   "id": "A8",
+   "title": "Quick swears (each with a clean twin)",
+   "moments": [
+    "error",
+    "test.fail"
+   ]
+  },
+  {
+   "id": "A9",
+   "title": "Full crash-outs (clean versions too)",
+   "moments": [
+    "test.fail.again",
+    "undo"
+   ]
+  },
+  {
+   "id": "A10",
+   "title": "Surprise and confusion"
+  },
+  {
+   "id": "A11",
+   "title": "Handing off to a colleague",
+   "moments": [
+    "colleague.start"
+   ]
+  },
+  {
+   "id": "A12",
+   "title": "A colleague reports back",
+   "moments": [
+    "colleague.back"
+   ]
+  },
+  {
+   "id": "A13",
+   "title": "Research",
+   "moments": [
+    "research"
+   ]
+  },
+  {
+   "id": "A14",
+   "title": "Tests: the run-up",
+   "moments": [
+    "test.run"
+   ]
+  },
+  {
+   "id": "A15",
+   "title": "Asides about the boss",
+   "moments": [
+    "boss.message"
+   ]
+  },
+  {
+   "id": "A16",
+   "title": "Idle muttering and remarks about life",
+   "moments": [
+    "wait"
+   ]
+  },
+  {
+   "id": "A17",
+   "title": "Non-word sounds",
+   "moments": [
+    "wait",
+    "reaction"
+   ]
+  },
+  {
+   "id": "A18",
+   "title": "Reactions to room events"
+  },
+  {
+   "id": "A19",
+   "title": "Being thanked or praised",
+   "moments": [
+    "thanks"
+   ]
+  },
+  {
+   "id": "A21",
+   "title": "A tiny visual nitpick (a pixel or two)"
+  },
+  {
+   "id": "A22",
+   "title": "Signing off and shipping",
+   "moments": [
+    "signoff",
+    "done"
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "id": "a1-01",
+   "category": "A1",
+   "text": "[thoughtful] Hmm…",
+   "caption": "Hmm…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-01-juniper-1.mp3",
+     "dur": 1.18,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-01-oliver-2.mp3",
+     "dur": 1.41,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a1-02",
+   "category": "A1",
+   "text": "Let me see…",
+   "caption": "Let me see…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-02-juniper-2.mp3",
+     "dur": 1.54,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-02-oliver-2.mp3",
+     "dur": 1.59,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a1-03",
+   "category": "A1",
+   "text": "Okay… okay. [exhales]",
+   "caption": "Okay… okay.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-03-juniper-2.mp3",
+     "dur": 3.45,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-03-oliver-2.mp3",
+     "dur": 3.55,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a1-04",
+   "category": "A1",
+   "text": "Wait. [short pause] Wait a second…",
+   "caption": "Wait. Wait a second…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-04-juniper-1.mp3",
+     "dur": 2.35,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-04-juniper-2.mp3",
+     "dur": 2.66,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-04-oliver-2.mp3",
+     "dur": 2.51,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a1-05",
+   "category": "A1",
+   "text": "[curious] That's weird…",
+   "caption": "That's weird…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-05-juniper-2.mp3",
+     "dur": 1.41,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-05-oliver-2.mp3",
+     "dur": 1.46,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a1-06",
+   "category": "A1",
+   "text": "Huh. That's… new.",
+   "caption": "Huh. That's… new.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-06-juniper-2.mp3",
+     "dur": 2.59,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-06-oliver-2.mp3",
+     "dur": 2.27,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a1-07",
+   "category": "A1",
+   "text": "[thoughtful] Right, so if that's there… then…",
+   "caption": "Right, so if that's there… then…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-07-juniper-2.mp3",
+     "dur": 3.79,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-07-oliver-2.mp3",
+     "dur": 3.55,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a1-08",
+   "category": "A1",
+   "text": "Hang on, hang on…",
+   "caption": "Hang on, hang on…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-08-juniper-2.mp3",
+     "dur": 2.04,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-08-oliver-2.mp3",
+     "dur": 1.88,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a1-09",
+   "category": "A1",
+   "text": "[sighs] What am I even looking at…",
+   "caption": "What am I even looking at…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-09-juniper-2.mp3",
+     "dur": 2.64,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-09-oliver-2.mp3",
+     "dur": 2.9,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a1-10",
+   "category": "A1",
+   "text": "Interesting… [thoughtful]",
+   "caption": "Interesting…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a1-10-juniper-2.mp3",
+     "dur": 1.36,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-10-oliver-1.mp3",
+     "dur": 1.38,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a1-10-oliver-2.mp3",
+     "dur": 1.59,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a2-01",
+   "category": "A2",
+   "text": "Here we go…",
+   "caption": "Here we go…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-01-juniper-1.mp3",
+     "dur": 1.23,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-01-oliver-1.mp3",
+     "dur": 1.25,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a2-02",
+   "category": "A2",
+   "text": "[exhales] Right. Let's do this.",
+   "caption": "Right. Let's do this.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-02-juniper-1.mp3",
+     "dur": 2.98,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-02-oliver-1.mp3",
+     "dur": 2.09,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-02-oliver-2.mp3",
+     "dur": 3.13,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a2-03",
+   "category": "A2",
+   "text": "Fingers crossed…",
+   "caption": "Fingers crossed…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-03-juniper-2.mp3",
+     "dur": 1.44,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-03-oliver-2.mp3",
+     "dur": 1.52,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a2-04",
+   "category": "A2",
+   "text": "[excited] This might be it!",
+   "caption": "This might be it!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-04-juniper-1.mp3",
+     "dur": 1.78,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-04-oliver-1.mp3",
+     "dur": 1.23,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a2-05",
+   "category": "A2",
+   "text": "Okay, let's GO!!!",
+   "caption": "Okay, let's GO!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-05-juniper-2.mp3",
+     "dur": 1.96,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-05-oliver-2.mp3",
+     "dur": 2.04,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a2-06",
+   "category": "A2",
+   "text": "[inhales deeply] Alright… one more time.",
+   "caption": "Alright… one more time.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-06-juniper-2.mp3",
+     "dur": 3.11,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-06-oliver-2.mp3",
+     "dur": 3.13,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a2-07",
+   "category": "A2",
+   "text": "Let's get started, then…",
+   "caption": "Let's get started, then…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-07-juniper-2.mp3",
+     "dur": 1.38,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-07-oliver-2.mp3",
+     "dur": 1.54,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a2-08",
+   "category": "A2",
+   "text": "[mischievously] Let's see what happens…",
+   "caption": "Let's see what happens…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a2-08-juniper-1.mp3",
+     "dur": 1.49,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-08-oliver-1.mp3",
+     "dur": 1.44,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a2-08-oliver-2.mp3",
+     "dur": 2.22,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a3-01",
+   "category": "A3",
+   "text": "[sarcastic] Oh, great…",
+   "caption": "Oh, great…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-01-juniper-2.mp3",
+     "dur": 1.72,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-01-oliver-2.mp3",
+     "dur": 1.7,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a3-02",
+   "category": "A3",
+   "text": "SERIOUSLY??? [sighs]",
+   "caption": "SERIOUSLY???",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-02-juniper-2.mp3",
+     "dur": 2.35,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-02-oliver-1.mp3",
+     "dur": 3.24,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a3-03",
+   "category": "A3",
+   "text": "[sighs] Sure, why not…",
+   "caption": "Sure, why not…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-03-juniper-2.mp3",
+     "dur": 2.64,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-03-oliver-1.mp3",
+     "dur": 3.11,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a3-04",
+   "category": "A3",
+   "text": "On it. [exhales]",
+   "caption": "On it.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-04-juniper-2.mp3",
+     "dur": 1.96,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-04-oliver-2.mp3",
+     "dur": 1.96,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a3-05",
+   "category": "A3",
+   "text": "Again??? [frustrated sigh]",
+   "caption": "Again???",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-05-juniper-2.mp3",
+     "dur": 2.35,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-05-oliver-2.mp3",
+     "dur": 2.19,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a3-06",
+   "category": "A3",
+   "text": "Okay, let's have a look…",
+   "caption": "Okay, let's have a look…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-06-juniper-2.mp3",
+     "dur": 2.04,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-06-oliver-2.mp3",
+     "dur": 2.35,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a3-07",
+   "category": "A3",
+   "text": "[dismissive] Mm-hm. Noted…",
+   "caption": "Mm-hm. Noted…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-07-juniper-1.mp3",
+     "dur": 1.8,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-07-juniper-2.mp3",
+     "dur": 2.09,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-07-oliver-1.mp3",
+     "dur": 1.72,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a3-08",
+   "category": "A3",
+   "text": "Right. Got it… [exhales]",
+   "caption": "Right. Got it…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-08-juniper-2.mp3",
+     "dur": 2.87,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-08-oliver-2.mp3",
+     "dur": 2.95,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a3-09",
+   "category": "A3",
+   "text": "[deadpan] Wonderful. Love that for me…",
+   "caption": "Wonderful. Love that for me…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a3-09-juniper-1.mp3",
+     "dur": 2.19,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a3-09-oliver-2.mp3",
+     "dur": 2.53,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a4-01",
+   "category": "A4",
+   "text": "Come on…",
+   "caption": "Come on…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-01-juniper-2.mp3",
+     "dur": 1.41,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-01-oliver-2.mp3",
+     "dur": 1.49,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a4-02",
+   "category": "A4",
+   "text": "[sarcastic] Any day now…",
+   "caption": "Any day now…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-02-juniper-1.mp3",
+     "dur": 1.25,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-02-juniper-2.mp3",
+     "dur": 1.78,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-02-oliver-1.mp3",
+     "dur": 1.99,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-02-oliver-2.mp3",
+     "dur": 1.72,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a4-03",
+   "category": "A4",
+   "text": "Still going? [sighs]",
+   "caption": "Still going?",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-03-juniper-2.mp3",
+     "dur": 2.27,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-03-oliver-2.mp3",
+     "dur": 2.35,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a4-04",
+   "category": "A4",
+   "text": "COME ON, COME ON!!!",
+   "caption": "COME ON, COME ON!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-04-juniper-2.mp3",
+     "dur": 2.19,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-04-oliver-2.mp3",
+     "dur": 1.96,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a4-06",
+   "category": "A4",
+   "text": "Almost there… probably.",
+   "caption": "Almost there… probably.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-06-juniper-1.mp3",
+     "dur": 2.77,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-06-oliver-1.mp3",
+     "dur": 3.03,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a4-08",
+   "category": "A4",
+   "text": "Is it… frozen? [short pause] No. Still going…",
+   "caption": "Is it… frozen? No. Still going…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-08-juniper-2.mp3",
+     "dur": 4.49,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-08-oliver-2.mp3",
+     "dur": 4.08,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a5-01",
+   "category": "A5",
+   "text": "There we go…",
+   "caption": "There we go…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-01-juniper-2.mp3",
+     "dur": 1.23,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-01-oliver-1.mp3",
+     "dur": 1.07,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a5-02",
+   "category": "A5",
+   "text": "[chuckles] Nice…",
+   "caption": "Nice…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-02-juniper-2.mp3",
+     "dur": 1.8,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-02-oliver-2.mp3",
+     "dur": 1.65,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a5-03",
+   "category": "A5",
+   "text": "That's more like it…",
+   "caption": "That's more like it…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-03-juniper-1.mp3",
+     "dur": 1.23,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-03-oliver-2.mp3",
+     "dur": 1.44,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a5-05",
+   "category": "A5",
+   "text": "Yes! [chuckles]",
+   "caption": "Yes!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-05-juniper-1.mp3",
+     "dur": 1.41,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-05-oliver-2.mp3",
+     "dur": 1.57,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a5-06",
+   "category": "A5",
+   "text": "Okay, that works. [exhales]",
+   "caption": "Okay, that works.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-06-juniper-1.mp3",
+     "dur": 3.03,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-06-juniper-2.mp3",
+     "dur": 2.64,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-06-oliver-1.mp3",
+     "dur": 3.16,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-06-oliver-2.mp3",
+     "dur": 2.77,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a5-07",
+   "category": "A5",
+   "text": "[mischievously] Look at that…",
+   "caption": "Look at that…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-07-juniper-2.mp3",
+     "dur": 1.83,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-07-oliver-2.mp3",
+     "dur": 2.01,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a5-08",
+   "category": "A5",
+   "text": "One down… [exhales]",
+   "caption": "One down…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-08-juniper-1.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-08-oliver-2.mp3",
+     "dur": 2.12,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a6-01",
+   "category": "A6",
+   "text": "FINALLY!!! [laughs]",
+   "caption": "FINALLY!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a6-01-juniper-2.mp3",
+     "dur": 2.01,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-01-oliver-2.mp3",
+     "dur": 2.09,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a6-03",
+   "category": "A6",
+   "text": "It works. [pause] It ACTUALLY works!!!",
+   "caption": "It works. It ACTUALLY works!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a6-03-juniper-2.mp3",
+     "dur": 3.45,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-03-oliver-1.mp3",
+     "dur": 4.62,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-03-oliver-2.mp3",
+     "dur": 3.19,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a6-04",
+   "category": "A6",
+   "text": "[laughs] YES! YES!!!",
+   "caption": "YES! YES!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a6-04-juniper-2.mp3",
+     "dur": 2.85,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-04-oliver-2.mp3",
+     "dur": 2.9,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a6-06",
+   "category": "A6",
+   "text": "[sighs] What a relief…",
+   "caption": "What a relief…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a6-06-juniper-1.mp3",
+     "dur": 1.41,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a6-06-juniper-2.mp3",
+     "dur": 2.48,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-06-oliver-1.mp3",
+     "dur": 2.51,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-06-oliver-2.mp3",
+     "dur": 2.32,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a6-07",
+   "category": "A6",
+   "text": "I am a GENIUS!!! [laughs]",
+   "caption": "I am a GENIUS!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a6-07-juniper-2.mp3",
+     "dur": 2.61,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-07-oliver-1.mp3",
+     "dur": 3.08,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a6-07-oliver-2.mp3",
+     "dur": 2.93,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-01",
+   "category": "A7",
+   "text": "Oh, not again…",
+   "caption": "Oh, not again…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-01-juniper-2.mp3",
+     "dur": 1.93,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-01-oliver-2.mp3",
+     "dur": 2.12,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a7-02",
+   "category": "A7",
+   "text": "Nope. [sighs]",
+   "caption": "Nope.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-02-juniper-2.mp3",
+     "dur": 2.09,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-02-oliver-2.mp3",
+     "dur": 1.96,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-03",
+   "category": "A7",
+   "text": "[sarcastic] Of course it broke…",
+   "caption": "Of course it broke…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-03-juniper-2.mp3",
+     "dur": 2.12,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-03-oliver-1.mp3",
+     "dur": 1.67,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-04",
+   "category": "A7",
+   "text": "[frustrated sigh] Why…",
+   "caption": "Why…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-04-juniper-2.mp3",
+     "dur": 1.85,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-04-oliver-2.mp3",
+     "dur": 1.99,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-05",
+   "category": "A7",
+   "text": "Okay, that's… not ideal.",
+   "caption": "Okay, that's… not ideal.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-05-juniper-2.mp3",
+     "dur": 3,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-05-oliver-1.mp3",
+     "dur": 2.77,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a7-07",
+   "category": "A7",
+   "text": "[deadpan] Brilliant. Just brilliant…",
+   "caption": "Brilliant. Just brilliant…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-07-juniper-2.mp3",
+     "dur": 2.74,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-07-oliver-2.mp3",
+     "dur": 2.87,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-08",
+   "category": "A7",
+   "text": "Hmm. [short pause] Back to the drawing board…",
+   "caption": "Hmm. Back to the drawing board…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-08-juniper-2.mp3",
+     "dur": 3.24,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-08-oliver-1.mp3",
+     "dur": 2.69,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a8-01",
+   "category": "A8",
+   "text": "[frustrated sigh] Fuck…",
+   "caption": "*Fuck*…",
+   "swear": true,
+   "clean": "a8-01c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-01-juniper-2.mp3",
+     "dur": 1.93,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.745,
+       1.463
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-01-oliver-2.mp3",
+     "dur": 2.09,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.825,
+       1.567
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-01c",
+   "category": "A8",
+   "text": "[frustrated sigh] Crap…",
+   "caption": "Crap…",
+   "twinOf": "a8-01",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-01c-juniper-2.mp3",
+     "dur": 1.85,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-01c-oliver-2.mp3",
+     "dur": 2.01,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-02",
+   "category": "A8",
+   "text": "Shit! [exhales sharply]",
+   "caption": "*Shit*!",
+   "swear": true,
+   "clean": "a8-02c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-02-juniper-2.mp3",
+     "dur": 2.09,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.025,
+       0.799
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-02-oliver-2.mp3",
+     "dur": 2.32,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.035,
+       0.839
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-02c",
+   "category": "A8",
+   "text": "Shoot! [exhales sharply]",
+   "caption": "Shoot!",
+   "twinOf": "a8-02",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-02c-juniper-2.mp3",
+     "dur": 2.04,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-02c-oliver-2.mp3",
+     "dur": 2.19,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-03",
+   "category": "A8",
+   "text": "Son of a… [exhales sharply]",
+   "caption": "Son of a…",
+   "swear": true,
+   "clean": "a8-03c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-03-juniper-2.mp3",
+     "dur": 2.77,
+     "fit": "grumpy",
+     "bleep": []
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-03-oliver-2.mp3",
+     "dur": 2.85,
+     "fit": "grumpy",
+     "bleep": []
+    }
+   ]
+  },
+  {
+   "id": "a8-03c",
+   "category": "A8",
+   "text": "Oh, come on… [exhales sharply]",
+   "caption": "Oh, come on…",
+   "twinOf": "a8-03",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-03c-juniper-2.mp3",
+     "dur": 2.9,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-03c-oliver-2.mp3",
+     "dur": 3.06,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-04",
+   "category": "A8",
+   "text": "Oh, for fuck's sake…",
+   "caption": "Oh, for *fuck*'s sake…",
+   "swear": true,
+   "clean": "a8-04c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-04-juniper-1.mp3",
+     "dur": 1.54,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.515,
+       1.01
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-04-oliver-2.mp3",
+     "dur": 2.17,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.545,
+       1.066
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-04c",
+   "category": "A8",
+   "text": "Oh, for crying out loud…",
+   "caption": "Oh, for crying out loud…",
+   "twinOf": "a8-04",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-04c-juniper-2.mp3",
+     "dur": 2.32,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-04c-oliver-2.mp3",
+     "dur": 2.32,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-05",
+   "category": "A8",
+   "text": "Fuck. Fuck. FUCK!!!",
+   "caption": "*Fuck*. *Fuck*. *FUCK*!!!",
+   "swear": true,
+   "clean": "a8-05c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-05-juniper-2.mp3",
+     "dur": 2.93,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.205,
+       0.655
+      ],
+      [
+       1.045,
+       1.485
+      ],
+      [
+       2.035,
+       2.585
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-05-oliver-2.mp3",
+     "dur": 2.66,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.165,
+       0.575
+      ],
+      [
+       1.005,
+       1.425
+      ],
+      [
+       1.945,
+       2.465
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-05c",
+   "category": "A8",
+   "text": "Crap. Crap. CRAP!!!",
+   "caption": "Crap. Crap. CRAP!!!",
+   "twinOf": "a8-05",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-05c-juniper-2.mp3",
+     "dur": 3.55,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-05c-oliver-1.mp3",
+     "dur": 3.45,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-06",
+   "category": "A8",
+   "text": "Goddammit… [sighs]",
+   "caption": "*Goddammit*…",
+   "swear": true,
+   "clean": "a8-06c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-06-juniper-2.mp3",
+     "dur": 2.51,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.035,
+       1.141
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-06-oliver-2.mp3",
+     "dur": 2.82,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.035,
+       1.281
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-06c",
+   "category": "A8",
+   "text": "Dang it… [sighs]",
+   "caption": "Dang it…",
+   "twinOf": "a8-06",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-06c-juniper-2.mp3",
+     "dur": 2.09,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-06c-oliver-2.mp3",
+     "dur": 2.25,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a8-07",
+   "category": "A8",
+   "text": "What the fuck??? [exhales]",
+   "caption": "What the *fuck*???",
+   "swear": true,
+   "clean": "a8-07c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-07-juniper-1.mp3",
+     "dur": 3.5,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.315,
+       0.875
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-07-oliver-1.mp3",
+     "dur": 3,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.415,
+       1.02
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-07c",
+   "category": "A8",
+   "text": "What the heck??? [exhales]",
+   "caption": "What the heck???",
+   "twinOf": "a8-07",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-07c-juniper-2.mp3",
+     "dur": 2.85,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-07c-oliver-2.mp3",
+     "dur": 2.56,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-08c",
+   "category": "A8",
+   "text": "Oh, brother… [sighs]",
+   "caption": "Oh, brother…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-08c-juniper-2.mp3",
+     "dur": 2.53,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-08c-oliver-2.mp3",
+     "dur": 2.66,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a9-01",
+   "category": "A9",
+   "text": "WHY?! WHY does this KEEP HAPPENING?!! [frustrated sigh]",
+   "caption": "WHY?! WHY does this KEEP HAPPENING?!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-01-juniper-2.mp3",
+     "dur": 4.13,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-01-oliver-2.mp3",
+     "dur": 3.89,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-02",
+   "category": "A9",
+   "text": "Are you FUCKING kidding me??? I JUST fixed that!!! [frustrated sigh]",
+   "caption": "Are you *FUCKING* kidding me??? I JUST fixed that!!!",
+   "swear": true,
+   "clean": "a9-02c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-02-juniper-2.mp3",
+     "dur": 4.99,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.545,
+       1.037
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-02-oliver-2.mp3",
+     "dur": 4.91,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.545,
+       1.039
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-02c",
+   "category": "A9",
+   "text": "Are you KIDDING me??? I JUST fixed that!!! [frustrated sigh]",
+   "caption": "Are you KIDDING me??? I JUST fixed that!!!",
+   "twinOf": "a9-02",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-02c-juniper-2.mp3",
+     "dur": 4.36,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-02c-oliver-1.mp3",
+     "dur": 4.08,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-03",
+   "category": "A9",
+   "text": "[shouts] That's it! I'm DONE! [pause] [exhales] …I'm not done.",
+   "caption": "That's it! I'm DONE! …I'm not done.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-03-juniper-2.mp3",
+     "dur": 4.99,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-03-oliver-2.mp3",
+     "dur": 4.47,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-04",
+   "category": "A9",
+   "text": "Oh, come ON!!! This is— this is SO stupid!!! [frustrated sigh]",
+   "caption": "Oh, come ON!!! This is— this is SO stupid!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-04-juniper-2.mp3",
+     "dur": 4.96,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-04-oliver-2.mp3",
+     "dur": 5.38,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-05",
+   "category": "A9",
+   "text": "WHAT THE HELL IS THIS SHIT??? [exhales sharply]",
+   "caption": "WHAT THE HELL IS THIS *SHIT*???",
+   "swear": true,
+   "clean": "a9-05c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-05-juniper-2.mp3",
+     "dur": 3.6,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.411,
+       1.975
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-05-oliver-1.mp3",
+     "dur": 4.05,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.693,
+       2.285
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-05c",
+   "category": "A9",
+   "text": "WHAT ON EARTH IS THIS??? [exhales sharply]",
+   "caption": "WHAT ON EARTH IS THIS???",
+   "twinOf": "a9-05",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-05c-juniper-2.mp3",
+     "dur": 4,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-05c-oliver-2.mp3",
+     "dur": 3.63,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-06",
+   "category": "A9",
+   "text": "Fuck this. FUCK THIS!!! [exhales sharply] …Okay. Okay.",
+   "caption": "*Fuck* this. *FUCK* THIS!!! …Okay. Okay.",
+   "swear": true,
+   "clean": "a9-06c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-06-juniper-2.mp3",
+     "dur": 5.72,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.205,
+       0.515
+      ],
+      [
+       1.385,
+       1.859
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-06-oliver-2.mp3",
+     "dur": 5.8,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.125,
+       0.395
+      ],
+      [
+       1.205,
+       1.575
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-06c",
+   "category": "A9",
+   "text": "Forget this. FORGET THIS!!! [exhales sharply] …Okay. Okay.",
+   "caption": "Forget this. FORGET THIS!!! …Okay. Okay.",
+   "twinOf": "a9-06",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-06c-juniper-2.mp3",
+     "dur": 5.33,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-06c-oliver-1.mp3",
+     "dur": 6.58,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-07",
+   "category": "A9",
+   "text": "I swear, if this breaks ONE more time… [frustrated sigh]",
+   "caption": "I swear, if this breaks ONE more time…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-07-juniper-2.mp3",
+     "dur": 4.36,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-07-oliver-2.mp3",
+     "dur": 4.13,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a10-01",
+   "category": "A10",
+   "text": "Wait, what?",
+   "caption": "Wait, what?",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-01-juniper-2.mp3",
+     "dur": 1.28,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-01-oliver-2.mp3",
+     "dur": 1.2,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a10-02",
+   "category": "A10",
+   "text": "[surprised] How???",
+   "caption": "How???",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-02-juniper-1.mp3",
+     "dur": 1.23,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-02-juniper-2.mp3",
+     "dur": 1.15,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-02-oliver-2.mp3",
+     "dur": 1.2,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a10-03",
+   "category": "A10",
+   "text": "That… shouldn't work.",
+   "caption": "That… shouldn't work.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-03-juniper-1.mp3",
+     "dur": 1.72,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-03-juniper-2.mp3",
+     "dur": 2.25,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-03-oliver-2.mp3",
+     "dur": 2.12,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a10-04",
+   "category": "A10",
+   "text": "[curious] Huh. Why did that work?",
+   "caption": "Huh. Why did that work?",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-04-juniper-2.mp3",
+     "dur": 2.04,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-04-oliver-2.mp3",
+     "dur": 2.12,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a10-05",
+   "category": "A10",
+   "text": "Hold on… what just happened?",
+   "caption": "Hold on… what just happened?",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-05-juniper-2.mp3",
+     "dur": 2.19,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-05-oliver-2.mp3",
+     "dur": 2.27,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a10-06",
+   "category": "A10",
+   "text": "WHAT??? [laughs] No way…",
+   "caption": "WHAT??? No way…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-06-juniper-1.mp3",
+     "dur": 2.43,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-06-oliver-2.mp3",
+     "dur": 2.69,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a10-07",
+   "category": "A10",
+   "text": "That's… unexpected. [thoughtful]",
+   "caption": "That's… unexpected.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-07-juniper-2.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-07-oliver-2.mp3",
+     "dur": 2.43,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a10-08",
+   "category": "A10",
+   "text": "Since WHEN does it do that???",
+   "caption": "Since WHEN does it do that???",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a10-08-juniper-2.mp3",
+     "dur": 1.96,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a10-08-oliver-2.mp3",
+     "dur": 2.12,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a11-01",
+   "category": "A11",
+   "text": "I'll let somebody else deal with this…",
+   "caption": "I'll let somebody else deal with this…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a11-01-juniper-2.mp3",
+     "dur": 2.25,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a11-01-oliver-1.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a11-01-oliver-2.mp3",
+     "dur": 2.17,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a11-02",
+   "category": "A11",
+   "text": "I'll let somebody else figure this out. [exhales]",
+   "caption": "I'll let somebody else figure this out.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a11-02-juniper-1.mp3",
+     "dur": 4,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a11-02-oliver-2.mp3",
+     "dur": 3.42,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a11-03",
+   "category": "A11",
+   "text": "[sarcastic] Delegation. The secret to my success…",
+   "caption": "Delegation. The secret to my success…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a11-03-juniper-1.mp3",
+     "dur": 3.42,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a11-03-juniper-2.mp3",
+     "dur": 3.4,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a11-03-oliver-1.mp3",
+     "dur": 3.45,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a11-05",
+   "category": "A11",
+   "text": "Okay. Someone else can have this one…",
+   "caption": "Okay. Someone else can have this one…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a11-05-juniper-2.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a11-05-oliver-2.mp3",
+     "dur": 2.61,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a11-07",
+   "category": "A11",
+   "text": "Let's get some help with this…",
+   "caption": "Let's get some help with this…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a11-07-juniper-2.mp3",
+     "dur": 1.8,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a11-07-oliver-1.mp3",
+     "dur": 1.25,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a12-03",
+   "category": "A12",
+   "text": "Okay, let's see what they found…",
+   "caption": "Okay, let's see what they found…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a12-03-juniper-2.mp3",
+     "dur": 2.3,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a12-03-oliver-2.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a12-04",
+   "category": "A12",
+   "text": "That was quick… [chuckles]",
+   "caption": "That was quick…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a12-04-juniper-2.mp3",
+     "dur": 1.65,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a12-04-oliver-2.mp3",
+     "dur": 1.8,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a12-05",
+   "category": "A12",
+   "text": "[sarcastic] Oh, look who's back…",
+   "caption": "Oh, look who's back…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a12-05-juniper-2.mp3",
+     "dur": 2.35,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a12-05-oliver-1.mp3",
+     "dur": 2.69,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a12-05-oliver-2.mp3",
+     "dur": 2.43,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a13-02",
+   "category": "A13",
+   "text": "[annoyed] Who WROTE this???",
+   "caption": "Who WROTE this???",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a13-02-juniper-2.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a13-02-oliver-2.mp3",
+     "dur": 1.67,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a13-05",
+   "category": "A13",
+   "text": "[thoughtful] Let me look this up…",
+   "caption": "Let me look this up…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a13-05-juniper-1.mp3",
+     "dur": 1.41,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a13-05-juniper-2.mp3",
+     "dur": 1.65,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a13-05-oliver-2.mp3",
+     "dur": 1.75,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a13-06",
+   "category": "A13",
+   "text": "Okay, what does the error actually say…",
+   "caption": "Okay, what does the error actually say…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a13-06-juniper-2.mp3",
+     "dur": 3.08,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a13-06-oliver-2.mp3",
+     "dur": 3.08,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a13-08",
+   "category": "A13",
+   "text": "Somebody on the internet has had this problem. Please…",
+   "caption": "Somebody on the internet has had this problem. Please…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a13-08-juniper-2.mp3",
+     "dur": 3.97,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a13-08-oliver-2.mp3",
+     "dur": 4.05,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a14-01",
+   "category": "A14",
+   "text": "Time to run the tests…",
+   "caption": "Time to run the tests…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-01-juniper-1.mp3",
+     "dur": 1.36,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-01-oliver-2.mp3",
+     "dur": 1.72,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a14-02",
+   "category": "A14",
+   "text": "Okay. Time to see if it works…",
+   "caption": "Okay. Time to see if it works…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-02-juniper-2.mp3",
+     "dur": 2.59,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-02-oliver-2.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a14-03",
+   "category": "A14",
+   "text": "[inhales deeply] Moment of truth…",
+   "caption": "Moment of truth…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-03-juniper-2.mp3",
+     "dur": 2.85,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-03-oliver-2.mp3",
+     "dur": 2.74,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a14-04",
+   "category": "A14",
+   "text": "Let's run them. Fingers crossed…",
+   "caption": "Let's run them. Fingers crossed…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-04-juniper-1.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-04-oliver-2.mp3",
+     "dur": 2.43,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a14-05",
+   "category": "A14",
+   "text": "[whispers] Please be green… please be green…",
+   "caption": "Please be green… please be green…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-05-juniper-1.mp3",
+     "dur": 2.74,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-05-oliver-1.mp3",
+     "dur": 2.69,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a14-07",
+   "category": "A14",
+   "text": "[mischievously] What could possibly go wrong…",
+   "caption": "What could possibly go wrong…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-07-juniper-2.mp3",
+     "dur": 2.61,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-07-oliver-2.mp3",
+     "dur": 2.64,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a15-01",
+   "category": "A15",
+   "text": "[sarcastic] Sure, boss…",
+   "caption": "Sure, boss…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-01-juniper-2.mp3",
+     "dur": 1.8,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-01-oliver-2.mp3",
+     "dur": 1.7,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-02",
+   "category": "A15",
+   "text": "Whatever you say, I guess… [sighs]",
+   "caption": "Whatever you say, I guess…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-02-juniper-2.mp3",
+     "dur": 3.19,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-02-oliver-1.mp3",
+     "dur": 2.98,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-05",
+   "category": "A15",
+   "text": "[sarcastic] Oh, I'd LOVE to…",
+   "caption": "Oh, I'd LOVE to…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-05-juniper-1.mp3",
+     "dur": 2.3,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-05-oliver-2.mp3",
+     "dur": 2.17,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-06",
+   "category": "A15",
+   "text": "Sure. Let's do it your way… [exhales]",
+   "caption": "Sure. Let's do it your way…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-06-juniper-1.mp3",
+     "dur": 2.12,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-06-oliver-2.mp3",
+     "dur": 3.53,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-07",
+   "category": "A15",
+   "text": "[dismissive] Mm-hm. Great idea, boss…",
+   "caption": "Mm-hm. Great idea, boss…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-07-juniper-1.mp3",
+     "dur": 2.48,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-07-oliver-2.mp3",
+     "dur": 2.53,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-08",
+   "category": "A15",
+   "text": "Okay, boss. On it…",
+   "caption": "Okay, boss. On it…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-08-juniper-2.mp3",
+     "dur": 1.88,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-08-oliver-2.mp3",
+     "dur": 1.85,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a15-09",
+   "category": "A15",
+   "text": "[chuckles] The boss has spoken…",
+   "caption": "The boss has spoken…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-09-juniper-2.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-09-oliver-2.mp3",
+     "dur": 2.69,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a15-10",
+   "category": "A15",
+   "text": "[sarcastic] Another \"quick change\". Sure…",
+   "caption": "Another \"quick change\". Sure…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-10-juniper-2.mp3",
+     "dur": 3.03,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-10-oliver-2.mp3",
+     "dur": 3.13,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-11",
+   "category": "A15",
+   "text": "Fine. [short pause] FINE!!! [sighs]",
+   "caption": "Fine. FINE!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-11-juniper-2.mp3",
+     "dur": 3.71,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-11-oliver-2.mp3",
+     "dur": 3.55,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-01",
+   "category": "A16",
+   "text": "[sighs] Where was I…",
+   "caption": "Where was I…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-01-juniper-2.mp3",
+     "dur": 2.09,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-01-oliver-2.mp3",
+     "dur": 2.09,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a16-02",
+   "category": "A16",
+   "text": "Could really do with a cup of coffee… [sighs]",
+   "caption": "Could really do with a cup of coffee…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-02-juniper-2.mp3",
+     "dur": 3.68,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-02-oliver-2.mp3",
+     "dur": 3.27,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a16-03",
+   "category": "A16",
+   "text": "[exhales] Should've been a carpenter…",
+   "caption": "Should've been a carpenter…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-03-juniper-2.mp3",
+     "dur": 2.74,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-03-oliver-2.mp3",
+     "dur": 2.72,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-04",
+   "category": "A16",
+   "text": "I need a break… [sighs]",
+   "caption": "I need a break…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-04-juniper-2.mp3",
+     "dur": 2.48,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-04-oliver-2.mp3",
+     "dur": 2.4,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-05",
+   "category": "A16",
+   "text": "[exhales] My back is killing me…",
+   "caption": "My back is killing me…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-05-juniper-2.mp3",
+     "dur": 3.06,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-05-oliver-2.mp3",
+     "dur": 2.9,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-06",
+   "category": "A16",
+   "text": "[softly] Okay. Little stretch…",
+   "caption": "Okay. Little stretch…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-06-juniper-2.mp3",
+     "dur": 2.66,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-06-oliver-1.mp3",
+     "dur": 3.24,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a16-07",
+   "category": "A16",
+   "text": "[deadpan] Living the dream…",
+   "caption": "Living the dream…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-07-juniper-2.mp3",
+     "dur": 1.65,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-07-oliver-2.mp3",
+     "dur": 1.59,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a16-08",
+   "category": "A16",
+   "text": "[thoughtful] I should drink some water…",
+   "caption": "I should drink some water…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-08-juniper-2.mp3",
+     "dur": 1.93,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-08-oliver-2.mp3",
+     "dur": 2.04,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a16-09",
+   "category": "A16",
+   "text": "Just a bit longer… then a walk. [exhales]",
+   "caption": "Just a bit longer… then a walk.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-09-juniper-2.mp3",
+     "dur": 3.89,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-09-oliver-2.mp3",
+     "dur": 4.13,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a17-01",
+   "category": "A17",
+   "text": "Ugh… [frustrated sigh]",
+   "caption": "Ugh…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-01-juniper-1.mp3",
+     "dur": 1.04,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-01-oliver-2.mp3",
+     "dur": 2.93,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a17-02",
+   "category": "A17",
+   "text": "Pfft. [snorts]",
+   "caption": "(snorts)",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-02-juniper-2.mp3",
+     "dur": 1.46,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-02-oliver-2.mp3",
+     "dur": 1.25,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a17-03",
+   "category": "A17",
+   "text": "[sighs] Hhh…",
+   "caption": "(sighs)",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-03-juniper-2.mp3",
+     "dur": 2.25,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-03-oliver-2.mp3",
+     "dur": 2.35,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a17-04",
+   "category": "A17",
+   "text": "[yawns] Haaah…",
+   "caption": "(yawns)",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-04-juniper-2.mp3",
+     "dur": 2.53,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-04-oliver-2.mp3",
+     "dur": 2.51,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a17-05",
+   "category": "A17",
+   "text": "[chuckles] Heh…",
+   "caption": "(chuckles)",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-05-juniper-2.mp3",
+     "dur": 1.7,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-05-oliver-2.mp3",
+     "dur": 1.88,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a17-06",
+   "category": "A17",
+   "text": "[laughs] Ha!",
+   "caption": "(laughs)",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-06-juniper-2.mp3",
+     "dur": 1.78,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-06-oliver-2.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a17-07",
+   "category": "A17",
+   "text": "Hmm-hmm-hmm… [hums]",
+   "caption": "(hums)",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-07-juniper-2.mp3",
+     "dur": 3.42,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-07-oliver-1.mp3",
+     "dur": 3.4,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a17-09",
+   "category": "A17",
+   "text": "Oof… [exhales]",
+   "caption": "Oof…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-09-juniper-2.mp3",
+     "dur": 1.99,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-09-oliver-2.mp3",
+     "dur": 2.01,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a17-10",
+   "category": "A17",
+   "text": "[exhales] Phew…",
+   "caption": "Phew…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-10-juniper-2.mp3",
+     "dur": 2.01,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-10-oliver-2.mp3",
+     "dur": 1.93,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a17-11",
+   "category": "A17",
+   "text": "Mm-hm… [softly]",
+   "caption": "Mm-hm…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-11-juniper-1.mp3",
+     "dur": 1.57,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-11-oliver-1.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a17-12",
+   "category": "A17",
+   "text": "Huh… [thoughtful]",
+   "caption": "Huh…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a17-12-juniper-1.mp3",
+     "dur": 1.15,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a17-12-oliver-2.mp3",
+     "dur": 1.23,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a18-01",
+   "category": "A18",
+   "text": "[surprised] Who's that?",
+   "caption": "Who's that?",
+   "reacts": "knock",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-01-juniper-1.mp3",
+     "dur": 1.23,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-01-juniper-2.mp3",
+     "dur": 1.15,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-01-oliver-1.mp3",
+     "dur": 0.91,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-01-oliver-2.mp3",
+     "dur": 1.15,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a18-02",
+   "category": "A18",
+   "text": "Not now… [sighs]",
+   "caption": "Not now…",
+   "reacts": "knock",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-02-juniper-2.mp3",
+     "dur": 2.17,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-02-oliver-1.mp3",
+     "dur": 2.64,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a18-04",
+   "category": "A18",
+   "text": "Uh… hello?",
+   "caption": "Uh… hello?",
+   "reacts": "knock",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-04-juniper-2.mp3",
+     "dur": 1.57,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-04-oliver-1.mp3",
+     "dur": 1.57,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a18-05",
+   "category": "A18",
+   "text": "[annoyed] Get OUT of here!!!",
+   "caption": "Get OUT of here!!!",
+   "reacts": "mosquito",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-05-juniper-2.mp3",
+     "dur": 1.67,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-05-oliver-2.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a18-07",
+   "category": "A18",
+   "text": "[sighs] Ahh… that's better.",
+   "caption": "Ahh… that's better.",
+   "reacts": "can",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-07-juniper-1.mp3",
+     "dur": 1.83,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-07-oliver-2.mp3",
+     "dur": 3.06,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a18-09",
+   "category": "A18",
+   "text": "[chuckles] Excuse me…",
+   "caption": "Excuse me…",
+   "reacts": "burp",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-09-juniper-2.mp3",
+     "dur": 2.04,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-09-oliver-1.mp3",
+     "dur": 2.22,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a18-10",
+   "category": "A18",
+   "text": "Better out than in… [chuckles]",
+   "caption": "Better out than in…",
+   "reacts": "burp",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-10-juniper-2.mp3",
+     "dur": 1.8,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-10-oliver-2.mp3",
+     "dur": 1.88,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a18-11",
+   "category": "A18",
+   "text": "[whispers] Nobody heard that…",
+   "caption": "Nobody heard that…",
+   "reacts": "fart",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-11-juniper-2.mp3",
+     "dur": 1.59,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-11-oliver-2.mp3",
+     "dur": 1.59,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a18-12",
+   "category": "A18",
+   "text": "[clears throat] Moving on…",
+   "caption": "Moving on…",
+   "reacts": "fart",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-12-juniper-2.mp3",
+     "dur": 1.96,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-12-oliver-2.mp3",
+     "dur": 2.12,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a18-14",
+   "category": "A18",
+   "text": "[curious] Hello? Lights?",
+   "caption": "Hello? Lights?",
+   "reacts": "lights",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-14-juniper-1.mp3",
+     "dur": 2.27,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-14-juniper-2.mp3",
+     "dur": 1.85,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-14-oliver-2.mp3",
+     "dur": 1.83,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a18-15",
+   "category": "A18",
+   "text": "[sighs] Here comes the vacuum…",
+   "caption": "Here comes the vacuum…",
+   "reacts": "vacuum",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-15-juniper-1.mp3",
+     "dur": 1.85,
+     "fit": "happy"
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-15-juniper-2.mp3",
+     "dur": 2.64,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-15-oliver-1.mp3",
+     "dur": 1.75,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-15-oliver-2.mp3",
+     "dur": 2.66,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a18-16",
+   "category": "A18",
+   "text": "[annoyed] What are they DOING up there???",
+   "caption": "What are they DOING up there???",
+   "reacts": "upstairs",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-16-juniper-2.mp3",
+     "dur": 1.99,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-16-oliver-2.mp3",
+     "dur": 2.19,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a18-17",
+   "category": "A18",
+   "text": "[softly] Hey, buddy…",
+   "caption": "Hey, buddy…",
+   "reacts": "dog",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-17-juniper-1.mp3",
+     "dur": 1.65,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a18-18",
+   "category": "A18",
+   "text": "Oh, goddammit… [annoyed]",
+   "caption": "Oh, *goddammit*…",
+   "swear": true,
+   "clean": "a18-18c",
+   "reacts": "mosquito",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-18-juniper-1.mp3",
+     "dur": 2.27,
+     "fit": "happy",
+     "bleep": [
+      [
+       0.385,
+       1.275
+      ]
+     ]
+    },
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-18-juniper-2.mp3",
+     "dur": 2.01,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.585,
+       1.644
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a18-18c",
+   "category": "A18",
+   "text": "Oh, come on… [annoyed]",
+   "caption": "Oh, come on…",
+   "twinOf": "a18-18",
+   "reacts": "mosquito",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a18-18c-juniper-2.mp3",
+     "dur": 2.35,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a18-18c-oliver-2.mp3",
+     "dur": 2.09,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-08",
+   "category": "A9",
+   "text": "Oh no. Oh no no no… [nervous laugh] Okay! Okay. We're fine. Everything is FINE!",
+   "caption": "Oh no. Oh no no no… Okay! Okay. We're fine. Everything is FINE!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-08-juniper-2.mp3",
+     "dur": 7.78,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-08-oliver-2.mp3",
+     "dur": 7.63,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a9-09",
+   "category": "A9",
+   "text": "[laughs] Wow. Okay… [pause] that broke in a way I didn't know was POSSIBLE!",
+   "caption": "Wow. Okay… that broke in a way I didn't know was POSSIBLE!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-09-juniper-1.mp3",
+     "dur": 6.43,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-09-oliver-1.mp3",
+     "dur": 5.96,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a9-10",
+   "category": "A9",
+   "text": "Ahh!!! [laughs] Why is it doing THAT??? [exhales] …Okay. Deep breath. We've got this.",
+   "caption": "Ahh!!! Why is it doing THAT??? …Okay. Deep breath. We've got this.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-10-juniper-2.mp3",
+     "dur": 7.55,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-10-oliver-1.mp3",
+     "dur": 7.39,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a9-11",
+   "category": "A9",
+   "text": "[gasps] It's all red! [pause] …That's fine. Red's a lovely colour, actually.",
+   "caption": "It's all red! …That's fine. Red's a lovely colour, actually.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-11-juniper-1.mp3",
+     "dur": 5.54,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-11-oliver-1.mp3",
+     "dur": 5.43,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a9-12",
+   "category": "A9",
+   "text": "Oh, you have GOT to be fucking kidding me!!! [frustrated sigh] AGAIN???",
+   "caption": "Oh, you have GOT to be *fucking* kidding me!!! AGAIN???",
+   "swear": true,
+   "clean": "a9-12c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-12-juniper-2.mp3",
+     "dur": 5.07,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.665,
+       2.184
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-12-oliver-2.mp3",
+     "dur": 4.83,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.645,
+       2.155
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-12c",
+   "category": "A9",
+   "text": "Oh, you have GOT to be kidding me!!! [frustrated sigh] AGAIN???",
+   "caption": "Oh, you have GOT to be kidding me!!! AGAIN???",
+   "twinOf": "a9-12",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-12c-juniper-2.mp3",
+     "dur": 4.44,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-12c-oliver-2.mp3",
+     "dur": 4.68,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-13",
+   "category": "A9",
+   "text": "That's it. I'm done. [pause] I'm moving to the woods. No fucking internet!!!",
+   "caption": "That's it. I'm done. I'm moving to the woods. No *fucking* internet!!!",
+   "swear": true,
+   "clean": "a9-13c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-13-juniper-2.mp3",
+     "dur": 5.8,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       4.545,
+       5.083
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-13-oliver-2.mp3",
+     "dur": 5.36,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       3.825,
+       4.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-13c",
+   "category": "A9",
+   "text": "That's it. I'm done. [pause] I'm moving to the woods. No internet!!!",
+   "caption": "That's it. I'm done. I'm moving to the woods. No internet!!!",
+   "twinOf": "a9-13",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-13c-juniper-2.mp3",
+     "dur": 5.15,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-13c-oliver-2.mp3",
+     "dur": 5.2,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-14",
+   "category": "A9",
+   "text": "[through gritted teeth] Breathe… breathe… [exhales] …FUCK!!!",
+   "caption": "Breathe… breathe… …*FUCK*!!!",
+   "swear": true,
+   "clean": "a9-14c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-14-juniper-1.mp3",
+     "dur": 4.49,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       3.395,
+       4.172
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-14-oliver-1.mp3",
+     "dur": 4.44,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       3.395,
+       4.135
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-14c",
+   "category": "A9",
+   "text": "[through gritted teeth] Breathe… breathe… [exhales] …NOPE!!!",
+   "caption": "Breathe… breathe… …NOPE!!!",
+   "twinOf": "a9-14",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-14c-juniper-2.mp3",
+     "dur": 4.49,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-14c-oliver-1.mp3",
+     "dur": 4.41,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-15",
+   "category": "A9",
+   "text": "[groans] I hate this. I HATE this. [pause] I hate pixels, I hate computers, I hate EVERYTHING!!!",
+   "caption": "I hate this. I HATE this. I hate pixels, I hate computers, I hate EVERYTHING!!!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-15-juniper-1.mp3",
+     "dur": 8.46,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-15-oliver-2.mp3",
+     "dur": 7.99,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-16",
+   "category": "A9",
+   "text": "Why. Why would you DO that??? [frustrated sigh] Who hurt you???",
+   "caption": "Why. Why would you DO that??? Who hurt you???",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-16-juniper-2.mp3",
+     "dur": 4.83,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-16-oliver-1.mp3",
+     "dur": 4.73,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a12-07",
+   "category": "A12",
+   "text": "[sarcastic] Oh, they're back. [pause] And they broke three things. Lovely…",
+   "caption": "Oh, they're back. And they broke three things. Lovely…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a12-07-juniper-1.mp3",
+     "dur": 5.56,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a12-07-oliver-2.mp3",
+     "dur": 5.38,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a12-08",
+   "category": "A12",
+   "text": "[sighs] Took them long enough… [pause] Let's see what they did to it.",
+   "caption": "Took them long enough… Let's see what they did to it.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a12-08-juniper-2.mp3",
+     "dur": 4.57,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a12-08-oliver-1.mp3",
+     "dur": 4.41,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a12-09",
+   "category": "A12",
+   "text": "[dismissive] Mm-hm. \"All done.\" [pause] Sure it is…",
+   "caption": "Mm-hm. \"All done.\" Sure it is…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a12-09-juniper-1.mp3",
+     "dur": 3.74,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a12-09-oliver-1.mp3",
+     "dur": 3.5,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a4-09",
+   "category": "A4",
+   "text": "[hums] Waiting's not so bad… [exhales] Bit of a breather.",
+   "caption": "Waiting's not so bad… Bit of a breather.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-09-juniper-2.mp3",
+     "dur": 6.22,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-09-oliver-2.mp3",
+     "dur": 5.02,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a4-10",
+   "category": "A4",
+   "text": "Come on, little tests… [pause] you can do it!",
+   "caption": "Come on, little tests… you can do it!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-10-juniper-2.mp3",
+     "dur": 3.63,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-10-oliver-1.mp3",
+     "dur": 3.71,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a4-11",
+   "category": "A4",
+   "text": "[cheerfully] Any moment now… [pause] aaany moment.",
+   "caption": "Any moment now… aaany moment.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a4-11-juniper-2.mp3",
+     "dur": 3.66,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a4-11-oliver-2.mp3",
+     "dur": 3.58,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a5-09",
+   "category": "A5",
+   "text": "[grudgingly] Fine. It works. [pause] Don't get used to it.",
+   "caption": "Fine. It works. Don't get used to it.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-09-juniper-2.mp3",
+     "dur": 4.23,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-09-oliver-2.mp3",
+     "dur": 4.02,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a5-11",
+   "category": "A5",
+   "text": "[unimpressed] Green. Great. [sighs] Next.",
+   "caption": "Green. Great. Next.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a5-11-juniper-1.mp3",
+     "dur": 3.42,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a5-11-oliver-1.mp3",
+     "dur": 3.4,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a14-08",
+   "category": "A14",
+   "text": "[sighs] Right. Let's see how much of this is on fire…",
+   "caption": "Right. Let's see how much of this is on fire…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-08-juniper-2.mp3",
+     "dur": 4.26,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-08-oliver-1.mp3",
+     "dur": 4.15,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a14-09",
+   "category": "A14",
+   "text": "[mutters] Run the tests… watch them fail… [pause] the circle of life.",
+   "caption": "Run the tests… watch them fail… the circle of life.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-09-juniper-2.mp3",
+     "dur": 4.91,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-09-oliver-2.mp3",
+     "dur": 4.99,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a14-10",
+   "category": "A14",
+   "text": "[deadpan] Moment of truth. [pause] Spoiler: it's broken.",
+   "caption": "Moment of truth. Spoiler: it's broken.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a14-10-juniper-1.mp3",
+     "dur": 4.23,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a14-10-oliver-2.mp3",
+     "dur": 4.08,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-09",
+   "category": "A7",
+   "text": "[sarcastic] Oh, great. [pause] Love that for me…",
+   "caption": "Oh, great. Love that for me…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-09-juniper-1.mp3",
+     "dur": 3.6,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-09-oliver-1.mp3",
+     "dur": 3.53,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-10",
+   "category": "A7",
+   "text": "[sarcastic] Oh, perfect. Just PERFECT. [pause] Exactly what I needed today.",
+   "caption": "Oh, perfect. Just PERFECT. Exactly what I needed today.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-10-juniper-2.mp3",
+     "dur": 5.96,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-10-oliver-2.mp3",
+     "dur": 5.59,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-11",
+   "category": "A7",
+   "text": "[sarcastic] Ah yes, my favourite… [pause] an error message that just says \"error\".",
+   "caption": "Ah yes, my favourite… an error message that just says \"error\".",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-11-juniper-2.mp3",
+     "dur": 6.01,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-11-oliver-2.mp3",
+     "dur": 5.8,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a7-12",
+   "category": "A7",
+   "text": "[deadpan] Yeah, that's going in the \"it's a feature\" pile.",
+   "caption": "Yeah, that's going in the \"it's a feature\" pile.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a7-12-juniper-1.mp3",
+     "dur": 3.71,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a7-12-oliver-1.mp3",
+     "dur": 3.63,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-13",
+   "category": "A15",
+   "text": "[sarcastic] Sure. Let's just change everything. [pause] Again. Why not.",
+   "caption": "Sure. Let's just change everything. Again. Why not.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-13-juniper-1.mp3",
+     "dur": 5.02,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-13-oliver-2.mp3",
+     "dur": 4.88,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a15-14",
+   "category": "A15",
+   "text": "[sighs] \"Quick one\", they said. [pause] It's never a quick one.",
+   "caption": "\"Quick one\", they said. It's never a quick one.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a15-14-juniper-2.mp3",
+     "dur": 5.17,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a15-14-oliver-1.mp3",
+     "dur": 5.22,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a13-09",
+   "category": "A13",
+   "text": "[sarcastic] Oh good, a fucking legacy codebase. [pause] My favourite.",
+   "caption": "Oh good, a *fucking* legacy codebase. My favourite.",
+   "swear": true,
+   "clean": "a13-09c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a13-09-juniper-1.mp3",
+     "dur": 4.81,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.165,
+       1.901
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a13-09-oliver-2.mp3",
+     "dur": 4.81,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.195,
+       1.882
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a13-09c",
+   "category": "A13",
+   "text": "[sarcastic] Oh good, a legacy codebase. [pause] My favourite.",
+   "caption": "Oh good, a legacy codebase. My favourite.",
+   "twinOf": "a13-09",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a13-09c-juniper-1.mp3",
+     "dur": 4.15,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a13-09c-oliver-1.mp3",
+     "dur": 4,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-10",
+   "category": "A16",
+   "text": "[exhales] My mum wanted me to be a dentist… [pause] She was right.",
+   "caption": "My mum wanted me to be a dentist… She was right.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-10-juniper-2.mp3",
+     "dur": 5.2,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-10-oliver-1.mp3",
+     "dur": 5.2,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-11",
+   "category": "A16",
+   "text": "[sighs] Should've opened a bakery… [pause] People LIKE bread.",
+   "caption": "Should've opened a bakery… People LIKE bread.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-11-juniper-1.mp3",
+     "dur": 4.57,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-11-oliver-2.mp3",
+     "dur": 4.57,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-12",
+   "category": "A16",
+   "text": "[mutters] Somewhere out there, a goat farmer is having a lovely day…",
+   "caption": "Somewhere out there, a goat farmer is having a lovely day…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-12-juniper-1.mp3",
+     "dur": 4,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-12-oliver-1.mp3",
+     "dur": 4.13,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-13",
+   "category": "A16",
+   "text": "Ten years of experience… [pause] and I still look up how to centre things.",
+   "caption": "Ten years of experience… and I still look up how to centre things.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-13-juniper-1.mp3",
+     "dur": 4.91,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-13-oliver-1.mp3",
+     "dur": 4.6,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-14",
+   "category": "A16",
+   "text": "[deadpan] Living the dream. [pause] Someone else's dream. A weird one.",
+   "caption": "Living the dream. Someone else's dream. A weird one.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-14-juniper-1.mp3",
+     "dur": 4.96,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-14-oliver-2.mp3",
+     "dur": 4.86,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-15",
+   "category": "A16",
+   "text": "[sighs] Coffee number four… [pause] or five. Who's counting? [pause] My heart is.",
+   "caption": "Coffee number four… or five. Who's counting? My heart is.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-15-juniper-2.mp3",
+     "dur": 6.56,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-15-oliver-2.mp3",
+     "dur": 6.32,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-16",
+   "category": "A16",
+   "text": "[mutters] I used to have hobbies… [pause] I think one of them was sleeping.",
+   "caption": "I used to have hobbies… I think one of them was sleeping.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-16-juniper-1.mp3",
+     "dur": 4.83,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-16-oliver-2.mp3",
+     "dur": 4.28,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-17",
+   "category": "A16",
+   "text": "[exhales] One day I'll retire… [pause] and never look at a screen again. [pause] …Who am I kidding.",
+   "caption": "One day I'll retire… and never look at a screen again. …Who am I kidding.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-17-juniper-1.mp3",
+     "dur": 7.92,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-17-oliver-2.mp3",
+     "dur": 7.37,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-18",
+   "category": "A16",
+   "text": "[mutters] Plants get sunlight. Cats get naps. [pause] I get… THIS.",
+   "caption": "Plants get sunlight. Cats get naps. I get… THIS.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-18-juniper-1.mp3",
+     "dur": 5.72,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-18-oliver-1.mp3",
+     "dur": 5.64,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a16-19",
+   "category": "A16",
+   "text": "[yawns] …Sorry. [pause] Long day. Long week. [pause] Long… decade.",
+   "caption": "…Sorry. Long day. Long week. Long… decade.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-19-juniper-1.mp3",
+     "dur": 7.03,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-19-oliver-2.mp3",
+     "dur": 7.31,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a16-20",
+   "category": "A16",
+   "text": "[content sigh] You know… [pause] this isn't a bad way to spend a day.",
+   "caption": "You know… this isn't a bad way to spend a day.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-20-juniper-1.mp3",
+     "dur": 4.08,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-20-oliver-2.mp3",
+     "dur": 4.1,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a16-21",
+   "category": "A16",
+   "text": "[chuckles] Note to self… [pause] drink some water. And maybe see the sun.",
+   "caption": "Note to self… drink some water. And maybe see the sun.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-21-juniper-2.mp3",
+     "dur": 5.96,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-21-oliver-2.mp3",
+     "dur": 6.01,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a16-22",
+   "category": "A16",
+   "text": "[hums] Little bit of code, little bit of coffee… [pause] life's good.",
+   "caption": "Little bit of code, little bit of coffee… life's good.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a16-22-juniper-2.mp3",
+     "dur": 6.14,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a16-22-oliver-1.mp3",
+     "dur": 5.93,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a19-01",
+   "category": "A19",
+   "text": "…Oh. [pause] Uh. You're welcome, I guess.",
+   "caption": "…Oh. Uh. You're welcome, I guess.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-01-juniper-2.mp3",
+     "dur": 4.15,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-01-oliver-2.mp3",
+     "dur": 4.08,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a19-02",
+   "category": "A19",
+   "text": "[surprised] Huh. A thank-you. [pause] Somebody write that down.",
+   "caption": "Huh. A thank-you. Somebody write that down.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-02-juniper-2.mp3",
+     "dur": 3.97,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-02-oliver-1.mp3",
+     "dur": 3.79,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a19-03",
+   "category": "A19",
+   "text": "[grudging] Yeah, yeah. [pause] Don't get used to it.",
+   "caption": "Yeah, yeah. Don't get used to it.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-03-juniper-1.mp3",
+     "dur": 3.71,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-03-oliver-2.mp3",
+     "dur": 3.53,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a19-04",
+   "category": "A19",
+   "text": "[caught off guard] Oh! [pause] Okay. That's… nice. Weird, but nice.",
+   "caption": "Oh! Okay. That's… nice. Weird, but nice.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-04-juniper-2.mp3",
+     "dur": 6.19,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-04-oliver-1.mp3",
+     "dur": 5.33,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a19-05",
+   "category": "A19",
+   "text": "[dry] Thanks. [pause] I'll frame it.",
+   "caption": "Thanks. I'll frame it.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-05-juniper-1.mp3",
+     "dur": 2.53,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-05-oliver-1.mp3",
+     "dur": 2.3,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a19-06",
+   "category": "A19",
+   "text": "[warm] Aw, thank you! [pause] That's really nice to hear.",
+   "caption": "Aw, thank you! That's really nice to hear.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-06-juniper-1.mp3",
+     "dur": 3.97,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-06-oliver-2.mp3",
+     "dur": 3.92,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a19-07",
+   "category": "A19",
+   "text": "[happy] Oh, you're welcome! [laughs] Glad it's right.",
+   "caption": "Oh, you're welcome! Glad it's right.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-07-juniper-2.mp3",
+     "dur": 3.34,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-07-oliver-1.mp3",
+     "dur": 3.19,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a19-08",
+   "category": "A19",
+   "text": "[pleased] See? [pause] Told you we'd get there.",
+   "caption": "See? Told you we'd get there.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-08-juniper-1.mp3",
+     "dur": 2.56,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-08-oliver-1.mp3",
+     "dur": 2.53,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a19-09",
+   "category": "A19",
+   "text": "[warm] Honestly? That made my day.",
+   "caption": "Honestly? That made my day.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a19-09-juniper-2.mp3",
+     "dur": 2.53,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a19-09-oliver-2.mp3",
+     "dur": 2.53,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a21-01",
+   "category": "A21",
+   "text": "[disbelief] Two. [pause] PIXELS.",
+   "caption": "Two. PIXELS.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-01-juniper-1.mp3",
+     "dur": 2.46,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-01-oliver-2.mp3",
+     "dur": 2.51,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a21-02",
+   "category": "A21",
+   "text": "[incredulous] You can't SEE two pixels. [pause] Nobody can see two pixels!",
+   "caption": "You can't SEE two pixels. Nobody can see two pixels!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-02-juniper-1.mp3",
+     "dur": 4.7,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-02-oliver-2.mp3",
+     "dur": 4.57,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a21-03",
+   "category": "A21",
+   "text": "[flat] Two pixels. [pause] To the left. [pause] Sure. Why not.",
+   "caption": "Two pixels. To the left. Sure. Why not.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-03-juniper-2.mp3",
+     "dur": 4.36,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-03-oliver-1.mp3",
+     "dur": 4.36,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a21-04",
+   "category": "A21",
+   "text": "[exasperated] It's CENTRED. [pause] It is literally, mathematically centred!",
+   "caption": "It's CENTRED. It is literally, mathematically centred!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-04-juniper-1.mp3",
+     "dur": 5.62,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-04-oliver-1.mp3",
+     "dur": 5.17,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a21-05",
+   "category": "A21",
+   "text": "[sarcastic] Oh, of course. [pause] Let me just get my microscope.",
+   "caption": "Oh, of course. Let me just get my microscope.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-05-juniper-2.mp3",
+     "dur": 3.79,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-05-oliver-1.mp3",
+     "dur": 4.08,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a21-06",
+   "category": "A21",
+   "text": "[disbelief] Wait… [pause] two pixels??? [laughs]",
+   "caption": "Wait… two pixels???",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-06-juniper-2.mp3",
+     "dur": 3.32,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-06-oliver-1.mp3",
+     "dur": 3.16,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a21-07",
+   "category": "A21",
+   "text": "[laughs] Two pixels? [pause] Okay… you've got a sharp eye, I'll give you that.",
+   "caption": "Two pixels? Okay… you've got a sharp eye, I'll give you that.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-07-juniper-2.mp3",
+     "dur": 6.27,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-07-oliver-2.mp3",
+     "dur": 5.64,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a21-08",
+   "category": "A21",
+   "text": "[amused] Two pixels to the left. [pause] Sure! Why not!",
+   "caption": "Two pixels to the left. Sure! Why not!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-08-juniper-2.mp3",
+     "dur": 4,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-08-oliver-1.mp3",
+     "dur": 4.05,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a21-09",
+   "category": "A21",
+   "text": "[bemused] Oh! [pause] That's… very precise. Okay!",
+   "caption": "Oh! That's… very precise. Okay!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a21-09-juniper-1.mp3",
+     "dur": 4.34,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a21-09-oliver-1.mp3",
+     "dur": 4.18,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a22-01",
+   "category": "A22",
+   "text": "[relieved, sarcastic] Shipped. [pause] Nobody touch ANYTHING.",
+   "caption": "Shipped. Nobody touch ANYTHING.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-01-juniper-1.mp3",
+     "dur": 3.45,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-01-oliver-2.mp3",
+     "dur": 3.74,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a22-02",
+   "category": "A22",
+   "text": "[dry] And it's out. [pause] Until tomorrow's quick change.",
+   "caption": "And it's out. Until tomorrow's quick change.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-02-juniper-1.mp3",
+     "dur": 3.45,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-02-oliver-1.mp3",
+     "dur": 3.55,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a22-03",
+   "category": "A22",
+   "text": "[exhales] Done. [pause] Finally. Done.",
+   "caption": "Done. Finally. Done.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-03-juniper-2.mp3",
+     "dur": 4.26,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-03-oliver-2.mp3",
+     "dur": 4.34,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a22-04",
+   "category": "A22",
+   "text": "[sarcastic] \"Ship it.\" [pause] Like it was nothing.",
+   "caption": "\"Ship it.\" Like it was nothing.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-04-juniper-1.mp3",
+     "dur": 3,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-04-oliver-1.mp3",
+     "dur": 3.08,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a22-05",
+   "category": "A22",
+   "text": "[tired] Pushed. [pause] I'm going to stare at a wall now.",
+   "caption": "Pushed. I'm going to stare at a wall now.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-05-juniper-2.mp3",
+     "dur": 4,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-05-oliver-2.mp3",
+     "dur": 3.89,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a22-06",
+   "category": "A22",
+   "text": "[satisfied] Shipped! [pause] That feels good.",
+   "caption": "Shipped! That feels good.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-06-juniper-1.mp3",
+     "dur": 2.85,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-06-oliver-2.mp3",
+     "dur": 3.16,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a22-07",
+   "category": "A22",
+   "text": "[happy] And… it's live! [laughs] Nice work, everyone.",
+   "caption": "And… it's live! Nice work, everyone.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-07-juniper-2.mp3",
+     "dur": 4.36,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-07-oliver-1.mp3",
+     "dur": 4.39,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a22-08",
+   "category": "A22",
+   "text": "[content] Done and dusted. [pause] Good one.",
+   "caption": "Done and dusted. Good one.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-08-juniper-2.mp3",
+     "dur": 2.61,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-08-oliver-1.mp3",
+     "dur": 2.59,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a22-09",
+   "category": "A22",
+   "text": "[exhales] Okay. [pause] That's a wrap.",
+   "caption": "Okay. That's a wrap.",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a22-09-juniper-1.mp3",
+     "dur": 3.45,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a22-09-oliver-1.mp3",
+     "dur": 3.53,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a8-11",
+   "category": "A8",
+   "text": "[frustrated] Shit. Shit. SHIT!!!",
+   "caption": "*Shit*. *Shit*. *SHIT*!!!",
+   "swear": true,
+   "clean": "a8-11c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-11-juniper-1.mp3",
+     "dur": 3,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.105,
+       0.765
+      ],
+      [
+       0.985,
+       1.605
+      ],
+      [
+       1.915,
+       2.695
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-11-oliver-2.mp3",
+     "dur": 3.08,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.075,
+       0.805
+      ],
+      [
+       1.215,
+       1.785
+      ],
+      [
+       2.005,
+       2.795
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-11c",
+   "category": "A8",
+   "text": "[frustrated] Crap. Crap. CRAP!!!",
+   "caption": "Crap. Crap. CRAP!!!",
+   "twinOf": "a8-11",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-11c-juniper-1.mp3",
+     "dur": 3.08,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-11c-oliver-1.mp3",
+     "dur": 3.19,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-13c",
+   "category": "A8",
+   "text": "[exasperated] Oh, for crying out loud…",
+   "caption": "Oh, for crying out loud…",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-13c-juniper-1.mp3",
+     "dur": 2.51,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-13c-oliver-1.mp3",
+     "dur": 2.56,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-14",
+   "category": "A8",
+   "text": "[outraged] Are you SHITTING me???",
+   "caption": "Are you *SHITTING* me???",
+   "swear": true,
+   "clean": "a8-14c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-14-juniper-2.mp3",
+     "dur": 1.67,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.355,
+       1.204
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-14-oliver-2.mp3",
+     "dur": 1.75,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.415,
+       1.087
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-14c",
+   "category": "A8",
+   "text": "[outraged] Are you KIDDING me???",
+   "caption": "Are you KIDDING me???",
+   "twinOf": "a8-14",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-14c-juniper-1.mp3",
+     "dur": 1.62,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-14c-oliver-1.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-15",
+   "category": "A8",
+   "text": "[yelling at the screen] Piece of SHIT!!!",
+   "caption": "Piece of *SHIT*!!!",
+   "swear": true,
+   "clean": "a8-15c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-15-juniper-1.mp3",
+     "dur": 1.57,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.491,
+       1.285
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-15-oliver-1.mp3",
+     "dur": 1.57,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.489,
+       1.225
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-15c",
+   "category": "A8",
+   "text": "[yelling at the screen] Piece of JUNK!!!",
+   "caption": "Piece of JUNK!!!",
+   "twinOf": "a8-15",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-15c-juniper-1.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-15c-oliver-1.mp3",
+     "dur": 1.65,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-16c",
+   "category": "A8",
+   "text": "[snapping] Son of a gun!",
+   "caption": "Son of a gun!",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-16c-juniper-1.mp3",
+     "dur": 1.96,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-16c-oliver-1.mp3",
+     "dur": 2.06,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-17",
+   "category": "A8",
+   "text": "[stunned] Holy shit…",
+   "caption": "Holy *shit*…",
+   "swear": true,
+   "clean": "a8-17c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-17-juniper-1.mp3",
+     "dur": 1.7,
+     "fit": "both",
+     "bleep": [
+      [
+       0.495,
+       1.435
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-17-oliver-1.mp3",
+     "dur": 1.8,
+     "fit": "both",
+     "bleep": [
+      [
+       0.525,
+       1.488
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-17c",
+   "category": "A8",
+   "text": "[stunned] Holy moly…",
+   "caption": "Holy moly…",
+   "twinOf": "a8-17",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-17c-juniper-1.mp3",
+     "dur": 1.88,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-17c-oliver-1.mp3",
+     "dur": 1.96,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a8-18",
+   "category": "A8",
+   "text": "[defeated] Fuck my life…",
+   "caption": "*Fuck* my life…",
+   "swear": true,
+   "clean": "a8-18c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-18-juniper-2.mp3",
+     "dur": 1.96,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.125,
+       0.679
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-18-oliver-2.mp3",
+     "dur": 1.91,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.045,
+       0.681
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-18c",
+   "category": "A8",
+   "text": "[defeated] Kill me now…",
+   "caption": "Kill me now…",
+   "twinOf": "a8-18",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-18c-juniper-1.mp3",
+     "dur": 1.62,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-18c-oliver-1.mp3",
+     "dur": 1.54,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-19",
+   "category": "A8",
+   "text": "[incredulous] What fresh fuckery is this???",
+   "caption": "What fresh *fuckery* is this???",
+   "swear": true,
+   "clean": "a8-19c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-19-juniper-2.mp3",
+     "dur": 2.56,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.045,
+       1.588
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-19-oliver-1.mp3",
+     "dur": 2.64,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.025,
+       1.646
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-19c",
+   "category": "A8",
+   "text": "[incredulous] What fresh nonsense is this???",
+   "caption": "What fresh nonsense is this???",
+   "twinOf": "a8-19",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-19c-juniper-1.mp3",
+     "dur": 2.53,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-19c-oliver-1.mp3",
+     "dur": 2.64,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-20",
+   "category": "A8",
+   "text": "[at the code] Oh, FUCK OFF!!!",
+   "caption": "Oh, *FUCK* OFF!!!",
+   "swear": true,
+   "clean": "a8-20c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-20-juniper-2.mp3",
+     "dur": 2.04,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.445,
+       0.815
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-20-oliver-1.mp3",
+     "dur": 1.88,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.645,
+       1.105
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-20c",
+   "category": "A8",
+   "text": "[at the code] Oh, GO AWAY!!!",
+   "caption": "Oh, GO AWAY!!!",
+   "twinOf": "a8-20",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-20c-juniper-1.mp3",
+     "dur": 2.27,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-20c-oliver-1.mp3",
+     "dur": 1.93,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a8-21",
+   "category": "A8",
+   "text": "[annoyed] Bollocks!",
+   "caption": "*Bollocks*!",
+   "swear": true,
+   "clean": "a8-21c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-21-juniper-2.mp3",
+     "dur": 1.1,
+     "fit": "both",
+     "bleep": [
+      [
+       0.035,
+       0.738
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-21-oliver-2.mp3",
+     "dur": 1.07,
+     "fit": "both",
+     "bleep": [
+      [
+       0.035,
+       0.747
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-21c",
+   "category": "A8",
+   "text": "[annoyed] Rubbish!",
+   "caption": "Rubbish!",
+   "twinOf": "a8-21",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-21c-juniper-1.mp3",
+     "dur": 1.31,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-21c-oliver-1.mp3",
+     "dur": 1.28,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a8-22",
+   "category": "A8",
+   "text": "[wincing] Oh shit, oh shit, oh shit…",
+   "caption": "Oh *shit*, oh *shit*, oh *shit*…",
+   "swear": true,
+   "clean": "a8-22c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-22-juniper-2.mp3",
+     "dur": 3.29,
+     "fit": "happy",
+     "bleep": [
+      [
+       0.405,
+       1.122
+      ],
+      [
+       1.265,
+       1.927
+      ],
+      [
+       2.065,
+       2.972
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-22-oliver-2.mp3",
+     "dur": 3.29,
+     "fit": "happy",
+     "bleep": [
+      [
+       0.465,
+       1.179
+      ],
+      [
+       1.325,
+       1.921
+      ],
+      [
+       2.025,
+       3.083
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-22c",
+   "category": "A8",
+   "text": "[wincing] Oh no, oh no, oh no…",
+   "caption": "Oh no, oh no, oh no…",
+   "twinOf": "a8-22",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-22c-juniper-1.mp3",
+     "dur": 3.34,
+     "fit": "both"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-22c-oliver-1.mp3",
+     "dur": 3.47,
+     "fit": "both"
+    }
+   ]
+  },
+  {
+   "id": "a8-23",
+   "category": "A8",
+   "text": "[laughing in disbelief] Well, shit. [laughs]",
+   "caption": "Well, *shit*.",
+   "swear": true,
+   "clean": "a8-23c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-23-juniper-2.mp3",
+     "dur": 3.13,
+     "fit": "happy",
+     "bleep": [
+      [
+       1.045,
+       1.915
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-23-oliver-2.mp3",
+     "dur": 2.98,
+     "fit": "happy",
+     "bleep": [
+      [
+       1.065,
+       1.975
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a8-23c",
+   "category": "A8",
+   "text": "[laughing in disbelief] Well, darn. [laughs]",
+   "caption": "Well, darn.",
+   "twinOf": "a8-23",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a8-23c-juniper-1.mp3",
+     "dur": 3.55,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a8-23c-oliver-1.mp3",
+     "dur": 2.98,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a9-17",
+   "category": "A9",
+   "text": "[building] This fucking… [pause] piece of… [shouting] SHIT… CODE!!!",
+   "caption": "This *fucking*… piece of… *SHIT*… CODE!!!",
+   "swear": true,
+   "clean": "a9-17c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-17-juniper-1.mp3",
+     "dur": 3.89,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.565,
+       1.035
+      ],
+      [
+       2.205,
+       2.795
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-17-oliver-2.mp3",
+     "dur": 3.84,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.525,
+       1.137
+      ],
+      [
+       2.145,
+       2.765
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-17c",
+   "category": "A9",
+   "text": "[building] This stupid… [pause] piece of… [shouting] JUNK… CODE!!!",
+   "caption": "This stupid… piece of… JUNK… CODE!!!",
+   "twinOf": "a9-17",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-17c-juniper-1.mp3",
+     "dur": 4.05,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-17c-oliver-1.mp3",
+     "dur": 4.05,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-18",
+   "category": "A9",
+   "text": "[shouting] NO. No no no. FUCK this. FUCK THIS!!! [exhales] …Okay. Okay.",
+   "caption": "NO. No no no. *FUCK* this. *FUCK* THIS!!! …Okay. Okay.",
+   "swear": true,
+   "clean": "a9-18c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-18-juniper-2.mp3",
+     "dur": 7,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       2.045,
+       2.375
+      ],
+      [
+       3.025,
+       3.525
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-18-oliver-1.mp3",
+     "dur": 7.16,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.785,
+       2.085
+      ],
+      [
+       2.785,
+       3.284
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-18c",
+   "category": "A9",
+   "text": "[shouting] NO. No no no. FORGET this. FORGET THIS!!! [exhales] …Okay. Okay.",
+   "caption": "NO. No no no. FORGET this. FORGET THIS!!! …Okay. Okay.",
+   "twinOf": "a9-18",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-18c-juniper-1.mp3",
+     "dur": 7.39,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-18c-oliver-1.mp3",
+     "dur": 6.45,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-19",
+   "category": "A9",
+   "text": "[losing it] Why. WHY. Why does this SHIT never just WORK??? [tired] …Right.",
+   "caption": "Why. WHY. Why does this *SHIT* never just WORK??? …Right.",
+   "swear": true,
+   "clean": "a9-19c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-19-juniper-2.mp3",
+     "dur": 5.96,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       2.454,
+       2.905
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-19-oliver-2.mp3",
+     "dur": 6.03,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       2.613,
+       3.064
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-19c",
+   "category": "A9",
+   "text": "[losing it] Why. WHY. Why does this STUFF never just WORK??? [tired] …Right.",
+   "caption": "Why. WHY. Why does this STUFF never just WORK??? …Right.",
+   "twinOf": "a9-19",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-19c-juniper-1.mp3",
+     "dur": 5.8,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-19c-oliver-1.mp3",
+     "dur": 5.72,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-20",
+   "category": "A9",
+   "text": "[raging] I swear to GOD, if this fucking thing breaks ONE more time… [pause] I'm going to throw it out the WINDOW!!!",
+   "caption": "I swear to GOD, if this *fucking* thing breaks ONE more time… I'm going to throw it out the WINDOW!!!",
+   "swear": true,
+   "clean": "a9-20c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-20-juniper-1.mp3",
+     "dur": 6.11,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.725,
+       2.102
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-20-oliver-1.mp3",
+     "dur": 6.03,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       1.785,
+       2.175
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-20c",
+   "category": "A9",
+   "text": "[raging] I swear, if this thing breaks ONE more time… [pause] I'm going to throw it out the WINDOW!!!",
+   "caption": "I swear, if this thing breaks ONE more time… I'm going to throw it out the WINDOW!!!",
+   "twinOf": "a9-20",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-20c-juniper-1.mp3",
+     "dur": 5.96,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-20c-oliver-1.mp3",
+     "dur": 5.88,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-21",
+   "category": "A9",
+   "text": "[screaming into hands] FUUUUCK!!! [muffled] …I'm fine. I'm fine.",
+   "caption": "*FUUUUCK*!!! …I'm fine. I'm fine.",
+   "swear": true,
+   "clean": "a9-21c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-21-juniper-2.mp3",
+     "dur": 3.94,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.255,
+       1.381
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-21-oliver-1.mp3",
+     "dur": 4.13,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.245,
+       1.357
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-21c",
+   "category": "A9",
+   "text": "[screaming into hands] AAARGH!!! [muffled] …I'm fine. I'm fine.",
+   "caption": "AAARGH!!! …I'm fine. I'm fine.",
+   "twinOf": "a9-21",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-21c-juniper-1.mp3",
+     "dur": 3.79,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-21c-oliver-1.mp3",
+     "dur": 4.13,
+     "fit": "grumpy"
+    }
+   ]
+  },
+  {
+   "id": "a9-22",
+   "category": "A9",
+   "text": "[nervous laugh] Oh shit. [pause] Oh, that's… that's all broken. [laughs] Brilliant!",
+   "caption": "Oh *shit*. Oh, that's… that's all broken. Brilliant!",
+   "swear": true,
+   "clean": "a9-22c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-22-juniper-2.mp3",
+     "dur": 7.16,
+     "fit": "happy",
+     "bleep": [
+      [
+       0.935,
+       1.525
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-22-oliver-1.mp3",
+     "dur": 6.74,
+     "fit": "happy",
+     "bleep": [
+      [
+       1.055,
+       1.595
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-22c",
+   "category": "A9",
+   "text": "[nervous laugh] Oh no. [pause] Oh, that's… that's all broken. [laughs] Brilliant!",
+   "caption": "Oh no. Oh, that's… that's all broken. Brilliant!",
+   "twinOf": "a9-22",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-22c-juniper-1.mp3",
+     "dur": 7.39,
+     "fit": "happy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-22c-oliver-1.mp3",
+     "dur": 6.92,
+     "fit": "happy"
+    }
+   ]
+  },
+  {
+   "id": "a9-23",
+   "category": "A9",
+   "text": "[shouting] Are you fucking KIDDING me??? [pause] Seriously??? [quiet] …Unbelievable.",
+   "caption": "Are you *fucking* KIDDING me??? Seriously??? …Unbelievable.",
+   "swear": true,
+   "clean": "a9-23c",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-23-juniper-1.mp3",
+     "dur": 5.38,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.525,
+       1.037
+      ]
+     ]
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-23-oliver-2.mp3",
+     "dur": 5.54,
+     "fit": "grumpy",
+     "bleep": [
+      [
+       0.565,
+       1.097
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a9-23c",
+   "category": "A9",
+   "text": "[shouting] Are you KIDDING me??? [pause] Seriously??? [quiet] …Unbelievable.",
+   "caption": "Are you KIDDING me??? Seriously??? …Unbelievable.",
+   "twinOf": "a9-23",
+   "takes": [
+    {
+     "voice": "juniper",
+     "file": "phrases/juniper/a9-23c-juniper-1.mp3",
+     "dur": 4.99,
+     "fit": "grumpy"
+    },
+    {
+     "voice": "oliver",
+     "file": "phrases/oliver/a9-23c-oliver-1.mp3",
+     "dur": 5.07,
+     "fit": "grumpy"
+    }
+   ]
+  }
+ ]
+}

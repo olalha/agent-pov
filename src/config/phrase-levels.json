@@ -1,0 +1,5 @@
+{
+ "_about": "How loud each kind of prepared line plays against the others, in dB on top of its recording. Every take was levelled on its own, which flattens a performance: a crash-out came out no louder than a sigh. A line plays at its category's offset plus its strength's (1-3, src/shared/phrases.ts intensity); resolved into each line's gain when the library loads. The master's compressor keeps the loudest lines under full scale.",
+ "categories": { "A1": -2, "A16": -2, "A17": -3 },
+ "strength": { "1": 0, "2": 1.5, "3": 3 }
+}

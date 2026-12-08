@@ -1,0 +1,10 @@
+{"s": 1, "e": "hello", "d": {"persona": "grumpy", "voice": "oliver", "voiceKey": "oliver", "narrator": {"provider": "anthropic", "model": "stub-model"}, "at": 0, "serverTime": 1767225601000, "consent": false, "session": {"id": "claude:-made-up/s1"}}}
+{"s": 1, "e": "stage", "d": {"stage": "live"}}
+{"s": 6, "e": "consent", "d": {"consent": true}}
+{"s": 7, "e": "recap", "d": {"lines": ["Task: tidy the shop page"]}}
+{"s": 12, "e": "cues", "d": {"cues": [{"t": 9, "type": "shot", "app": "term", "head": "Run the tests", "ok": true, "badge": "ok"}, {"t": 11, "type": "shot", "app": "tests", "head": "2 passed", "ok": true, "counts": {"passed": 2, "failed": 0, "errors": 0, "skipped": 0, "total": 2, "dots": ""}}], "lines": []}}
+{"s": 12, "e": "cues", "d": {"cues": [{"t": 13, "type": "say", "line": "l0", "dur": 3}], "lines": [{"id": "l0", "text": "[sighs] Two green ticks. Lovely.", "speak": "Two green ticks. Lovely.", "dur": 3}]}}
+{"s": 12, "e": "cues", "d": {"cues": [{"t": 13, "type": "say", "line": "l0", "dur": 3}], "lines": []}}
+{"s": 19, "e": "cues", "d": {"cues": [{"t": 19, "type": "chat.reply", "text": "Done, both tests pass."}, {"t": 21, "type": "idle", "realWait": 10, "dur": 10}], "lines": []}}
+{"s": 25, "e": "cues", "d": {"cues": [{"t": 24, "type": "say", "line": "l1", "dur": 1.4}], "lines": [{"id": "l1", "text": "Hmm\u2026", "speak": "Hmm\u2026", "dur": 1.4, "phrase": "a1-01", "audio": "phrases/x.mp3"}]}}
+{"s": 61, "e": "left", "d": {"stopped": "time up"}}

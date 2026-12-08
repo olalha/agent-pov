@@ -1,0 +1,33 @@
+# Security fixes only. Version updates are switched off (open-pull-requests-limit: 0);
+# Dependabot still opens a pull request as soon as a dependency has a published
+# vulnerability, one grouped pull request per ecosystem. The monthly schedule is
+# required by the file format and only matters if version updates are turned on.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories: ["/", "/web"]
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]

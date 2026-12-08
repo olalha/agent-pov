@@ -1,0 +1,27 @@
+# agent-pov in a container:
+#   mkdir -p data/config data/data ~/.claude/projects ~/.codex/sessions   (a missing session folder would be made by Docker, as root)
+#   POV_UID=$(id -u) POV_GID=$(id -g) docker compose up --build -d
+#   docker compose logs pov | grep token   (open that link)
+# Session folders are mounted read-only; agent-pov never writes to them or drives the agent.
+services:
+  pov:
+    build: .
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: [no-new-privileges:true]
+    cap_drop: [ALL]
+    user: "${POV_UID:-1000}:${POV_GID:-1000}"      # must be able to read your session folders
+    environment:
+      POV_CONFIG_DIR: /config                       # keys, settings, the access token (mode 0600)
+      POV_HOST_CONFIG_DIR: "${POV_CONFIG_PATH:-${PWD}/data/config}"   # the same folder on your machine (absolute): hooks read the token there
+      POV_DATA: /data                               # saved sessions, the ledgers
+      CLAUDE_PROJECTS: /sessions/claude
+      CODEX_SESSIONS: /sessions/codex
+      OPENCODE_DATA: "off"                          # OpenCode keeps SQLite under its data dir: run agent-pov on the host for it
+    env_file: [{ path: .env, required: false }]     # optional keys: OPENROUTER_API_KEY, ELEVENLABS_API_KEY, …
+    volumes:
+      - "${CLAUDE_PROJECTS_DIR:-~/.claude/projects}:/sessions/claude:ro"   # only the sessions, never ~/.claude
+      - "${CODEX_SESSIONS_DIR:-~/.codex/sessions}:/sessions/codex:ro"      # only the sessions, never ~/.codex
+      - "${POV_CONFIG_PATH:-./data/config}:/config"
+      - "${POV_DATA_PATH:-./data/data}:/data"
+    ports: ["127.0.0.1:4310:4310"]                  # this machine only; put your own auth in front to go further

@@ -1,0 +1,9 @@
+{
+ "nightshift": { "name": "a rented room", "about": "rain on the window, neon signs outside, empty cans and an ashtray on the desk, a fan; wind gusts, the neighbours upstairs, a knock at the door now and then" },
+ "afterhours": { "name": "an empty open-plan office", "about": "rows of dark desks, the cleaner's vacuum doing the rounds, a late delivery, a knock now and then" },
+ "closet": { "name": "a basement server closet", "about": "humming racks and fans, a drip from the ceiling into a bucket, footsteps overhead, a rat now and then" },
+ "orbital": { "name": "a lone desk on a space station", "about": "the Earth out of the window and its sunrises, crumbs floating by, a lasagne in the galley, a family photo, the odd incident alarm" },
+ "openplan": { "name": "a busy open-plan office", "about": "colleagues in huddles and stand-ups, a ping-pong table, someone microwaving fish, a delivery robot, the lift" },
+ "skyscraper": { "name": "a corner desk on the 54th floor", "about": "glass walls and the city below, the blinds, the cleaner, an executive passing, a pigeon on the ledge, a helicopter now and then" },
+ "coworking": { "name": "a warehouse co-working space", "about": "someone pitching on a call, the espresso machine, a gong for every win, the office dog, pizza deliveries, too few sockets" }
+}

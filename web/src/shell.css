@@ -1,0 +1,251 @@
+/* Player shell: the stage, subtitles, control bar and Settings panel (the watch views).
+   Desktop: the stage fills the window above a slim bar, subtitles overlay its bottom.
+   Phones: stage, subtitles below it, then the bar; Settings is a bottom sheet. */
+:root {
+  --bg: #07060b; --fg: #e9e4d8; --dim: #8a8598; --amber: #eab350; --line: #221f2e;
+  --panel: #100e17; --ctl: #14121c; --ctl-line: #2e2a3e; --sub: #fff3d6;
+  --bar-h: 52px; --radius: 6px;
+}
+/* the interface at 90 % of its drawn size on a desktop, as if the browser were zoomed out (the room keeps its
+   framing): the menu, the bar, the captions, Settings, the pop-ups and dialogs. Phones keep 100 %: their tap
+   targets (44 px) and fields (16 px, or iOS zooms in on a tap) are at their floors. A length set from script
+   on one of these is in its zoomed units (pop.ts divides by it). */
+:root { --ui-zoom: 1; --sal: env(safe-area-inset-left, 0px); --sar: env(safe-area-inset-right, 0px); } /* the safe-area insets, for pop.ts */
+@media (pointer: fine) and (min-width: 641px) and (min-aspect-ratio: 801/1000) { :root { --ui-zoom: .9; } }
+#home, #settings, #bar, #area > :not(#frame), #sound-pop, #who-pop, #music-pop, #time-pop, #clip-pop, #episode-pop, #scene-pop, dialog.pov, #token-screen, .q-toast { zoom: var(--ui-zoom); }
+* { box-sizing: border-box; }
+html { touch-action: manipulation; }
+html, body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+button, select, input { font: inherit; color: inherit; }
+.icon { display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; background: var(--ctl); border: 1px solid var(--ctl-line); border-radius: var(--radius); color: var(--fg); cursor: pointer; text-decoration: none; flex: none; transition: border-color .15s, color .15s, background-color .15s; }
+.icon:hover, .icon:focus-visible { border-color: var(--amber); color: var(--amber); outline: none; }
+.icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- layout ---------- */
+#app { display: flex; flex-direction: column; height: 100vh; height: 100dvh; padding-top: env(safe-area-inset-top); }
+#area { position: relative; flex: 1; min-height: 0; display: grid; place-items: center; overflow: hidden; }
+/* the frame is centred in its area, also when it is bigger than the area (Fill crops a phone's sides) */
+#frame { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; }
+#stage-wrap { position: absolute; inset: 0; background: #000; overflow: hidden; }
+#frame.boxed #stage-wrap { border-radius: var(--radius); }
+#stage { position: absolute; inset: 0; }
+#back { position: absolute; left: max(10px, env(safe-area-inset-left)); top: 10px; z-index: 6; background: rgba(7, 6, 11, .6); border-color: rgba(58, 53, 80, .8); }
+
+/* the start overlay */
+#start { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(4, 3, 8, .55); border: 0; color: var(--fg); cursor: pointer; z-index: 3; }
+#start span { display: block; padding: 14px 22px; border: 1px solid #3a3550; border-radius: var(--radius); background: rgba(7, 6, 11, .8); font-size: 16px; white-space: nowrap; }
+#start small { display: block; color: var(--dim); font-size: 12px; margin-top: 6px; }
+#start[hidden] { display: none; }
+
+/* subtitles: a soft band over the bottom of the stage */
+/* one column the width of the stage: the band's 88 % is of that (a column sized to the band would make it 88 % of
+   the band itself: every caption would wrap, and a one-word one, "(sighs)", break in the middle) */
+#sub { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr); place-content: end center; padding: 32px 6% calc(3.5% + var(--bar-h)); text-align: center; pointer-events: none; background: linear-gradient(to bottom, transparent, rgba(4, 3, 8, .55)); transition: opacity .25s; }
+#sub .band { display: inline-block; max-width: 88%; justify-self: center; background: rgba(12, 10, 18, .72); border-radius: var(--radius); padding: 6px 14px 8px; transition: opacity .25s; }
+#sub .tag { display: block; color: var(--dim); font-size: 12px; letter-spacing: .04em; min-height: 1.3em; }
+/* a long line (past a subtitle's length, 40 characters) wraps to two balanced rows inside the band; a short one stays
+   on one row; the band never runs edge to edge */
+#sub .line { display: block; max-width: 40ch; font-size: clamp(16px, 1.6vw, 22px); color: var(--sub); font-style: italic; text-wrap: balance; overflow-wrap: break-word; } /* break-word: only a word longer than the band breaks */
+#sub.empty { opacity: 0; }
+#sub.thought .line { color: var(--dim); } /* a caption the dev doesn't say aloud (no clip in a voiced session) */
+body.no-subs #sub { display: none; }
+
+/* the control bar */
+/* the bar lies over the bottom of the scene (it never takes the scene's room: no strip in the menu, no resize going in or out) */
+#bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; display: flex; align-items: center; gap: 8px; height: var(--bar-h); padding: 4px max(10px, env(safe-area-inset-left)) max(4px, env(safe-area-inset-bottom)); background: linear-gradient(to bottom, transparent, rgba(4, 3, 8, .72) 45%); }
+#app { position: relative; }
+#play { width: 52px; font-size: 16px; }
+#scrub { flex: 1; min-width: 60px; height: 44px; accent-color: var(--amber); margin: 0; }
+#time { font-size: 12px; color: var(--dim); white-space: nowrap; min-width: 84px; text-align: right; }
+#status { flex: 1; min-width: 0; color: var(--dim); font-size: 12px; line-height: 1.25; overflow-wrap: anywhere; }
+#full[hidden] { display: none; }
+body.no-fullscreen #full { display: none; }
+:root:fullscreen { background: var(--bg); }
+
+/* ---------- phones: the stage takes all the height the bar leaves, the captions lie over its foot ---------- */
+/* exactly the visible screen (dvh follows the browser's toolbars): the bar is always on screen, nothing
+   scrolls, and no empty band sits between the scene and the bar */
+@media (max-width: 640px), (max-aspect-ratio: 4/5) {
+  #app { height: 100vh; height: 100dvh; overflow: hidden; }
+  #area { flex: 1 1 auto; min-height: 0; }
+  #sub { padding: 28px 4% 10px; }
+  #sub .line { font-size: 16px; }
+  /* two rows: the scrubber (or the live status) with the time and full screen, then every other button, play
+     first (eight 44 px buttons fit one row at 390 px with 2 px between; the demo shows all eight, so a button
+     that appears a moment after the start never wraps into a third row and shrinks the picture) */
+  #bar { position: static; flex: none; background: var(--bg); display: flex; flex-wrap: wrap; align-items: center; gap: 2px 2px; height: auto; padding: 0 max(8px, env(safe-area-inset-left)) max(8px, env(safe-area-inset-bottom)); }
+  #scrub, #status { order: -2; flex: 1 1 calc(100% - 150px); min-width: 0; width: auto; }
+  #time { order: -1; flex: 0 0 96px; min-width: 0; text-align: right; }
+  #full { order: -1; }
+  #play { margin-right: auto; }
+}
+
+/* ---------- Settings: side panel on desktop, bottom sheet on phones ---------- */
+#scrim { position: fixed; inset: 0; z-index: 19; background: rgba(0, 0, 0, .45); opacity: 0; pointer-events: none; transition: opacity .2s; }
+/* the panel: a header that stays put (Back, the title, close, the search) over a body that scrolls on its own.
+   Nothing inside may be wider than the panel: every row shrinks (min-width 0) and long words break. */
+#settings { position: fixed; z-index: 20; top: 0; right: 0; bottom: 0; width: clamp(360px, 32vw, 480px); max-width: 100vw; box-sizing: border-box; display: flex; flex-direction: column; overflow: hidden; background: var(--panel); border-left: 1px solid var(--line); transform: translateX(105%); visibility: hidden; overflow-wrap: anywhere; }
+#settings { will-change: transform; transition: transform .24s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .24s; }
+body.settings-open #settings { transform: none; visibility: visible; transition: transform .26s cubic-bezier(.2, .8, .2, 1), visibility 0s; }
+#settings .set-head { flex: none; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px 10px; padding: max(10px, env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) 10px 16px; border-bottom: 1px solid var(--line); }
+#settings .set-head h2 { font-size: 15px; margin: 0; letter-spacing: .04em; }
+#settings #set-search { grid-column: 1 / -1; width: 100%; min-width: 0; height: 40px; box-sizing: border-box; background: var(--ctl); border: 1px solid var(--ctl-line); border-radius: var(--radius); padding: 0 12px; font-size: 14px; color: var(--fg); }
+#settings #set-search:focus-visible { outline: 2px solid var(--amber); outline-offset: -1px; }
+#settings .set-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; padding: 0 calc(16px + env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) 16px; }
+#settings .set-body * { min-width: 0; max-width: 100%; }
+#settings .set-body input[type=checkbox] { max-width: none; }
+#settings section.group { border-bottom: 1px solid var(--line); }
+#settings section.group[hidden] { display: none; }
+#settings h3 { margin: 0; }
+#settings .sec { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 8px; min-height: 48px; padding: 0; background: none; border: 0; color: var(--dim); font: inherit; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; text-align: left; cursor: pointer; }
+#settings .sec svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: transform .15s; }
+#settings .sec[aria-expanded="true"] svg { transform: rotate(90deg); }
+#settings .sec:hover, #settings .sec:focus-visible { color: var(--fg); outline: none; }
+#settings .sec:focus-visible span { text-decoration: underline; text-underline-offset: 4px; }
+#settings .grp { padding: 0 0 14px; }
+#settings .grp[hidden] { display: none; }
+#settings .grp > .note { margin: -4px 0 12px; }
+#settings .set-item.miss, #settings .set-item[hidden] { display: none; }
+#settings .set-item.block { margin: 0 0 12px; }
+#settings .set-item.block:last-child { margin-bottom: 0; }
+#settings h4 { font-size: 13px; font-weight: normal; color: var(--fg); margin: 4px 0 6px; }
+#settings .no-match { margin: 16px 0; }
+.set-row { display: grid; gap: 6px; margin: 0 0 12px; }
+.set-row:last-child { margin-bottom: 0; }
+.set-row > label, .set-row > .label { font-size: 13px; color: var(--fg); overflow-wrap: anywhere; }
+.set-row .hint { font-size: 12px; color: var(--dim); }
+.set-row .hint:empty { display: none; }
+.set-row select { width: 100%; height: 44px; background: var(--ctl); border: 1px solid var(--ctl-line); border-radius: var(--radius); padding: 0 10px; font-size: 14px; }
+.seg { display: flex; gap: 0; border: 1px solid var(--ctl-line); border-radius: var(--radius); overflow: hidden; }
+.seg button { flex: 1; min-height: 40px; background: var(--ctl); border: 0; border-right: 1px solid var(--ctl-line); font-size: 13px; cursor: pointer; line-height: 1.2; padding: 6px 8px; overflow-wrap: anywhere; transition: background-color .15s, color .15s; }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-checked="true"] { background: #2a2416; color: var(--amber); }
+/* a picture grid (the scene picker): same radio group, a thumbnail per choice */
+.seg.thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; border: 0; overflow: visible; }
+.seg.thumbs button, .seg.thumbs button:last-child { display: grid; gap: 5px; align-content: start; padding: 4px 4px 6px; border: 1px solid var(--ctl-line); border-radius: var(--radius); text-align: left; white-space: normal; line-height: 1.25; font-size: 12px; }
+.seg.thumbs img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; background: #000; }
+.seg.thumbs button[aria-checked="true"] { border-color: var(--amber); }
+.seg.thumbs button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.seg button:focus-visible { outline: 2px solid var(--amber); outline-offset: -2px; }
+.toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; cursor: pointer; }
+.toggle span { font-size: 13px; min-width: 0; overflow-wrap: anywhere; }
+.toggle input { appearance: none; -webkit-appearance: none; flex: none; width: 44px; height: 26px; border-radius: 13px; background: #2a2738; border: 1px solid var(--ctl-line); position: relative; cursor: pointer; transition: background-color .15s; margin: 0; }
+.toggle input::after { content: ""; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; border-radius: 50%; background: var(--dim); transition: transform .15s, background-color .15s; }
+.toggle input:checked { background: #4a3c18; }
+.toggle input:checked::after { transform: translateX(18px); background: var(--amber); }
+.toggle input:disabled { opacity: .5; }
+.toggle input:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.vol { display: grid; grid-template-columns: 6.4em minmax(0, 1fr) 2.9em; align-items: center; gap: 8px; min-height: 40px; font-size: 13px; }
+.vol span { font-size: 13px; }
+.vol output { font-size: 12px; color: var(--dim); text-align: right; }
+.vol input { width: 100%; accent-color: var(--amber); height: 32px; margin: 0; }
+
+@media (max-width: 640px), (max-aspect-ratio: 4/5) {
+  #settings { top: auto; left: 0; width: auto; max-width: none; max-height: 82vh; max-height: 82dvh; border-left: 0; border-top: 1px solid var(--line); border-radius: 12px 12px 0 0; transform: translateY(105%); }
+  body.settings-open #scrim { opacity: 1; pointer-events: auto; }
+}
+@media (pointer: coarse), (max-width: 640px) { input, select, textarea { font-size: max(16px, 1em); } .set-row select { font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { #settings, #scrim, #sub, #sub .band { transition: none; } }
+
+/* ---------- watching: replay or live ---------- */
+body:not(.mode-replay) #play, body:not(.mode-replay) #scrub, body:not(.mode-replay) #time { display: none; }
+body.mode-replay #status:empty { display: none; }
+#status.warn { color: var(--amber); }
+#back[hidden] { display: none; }
+/* the recap card (watch.ts showRecap): a heading, two or three short lines, Watch. It stays long enough to be read,
+   then goes by itself: the thin line along its foot runs out (paused while the pointer or the focus is on the card);
+   Watch, Enter, Esc or a tap anywhere closes it at once */
+#recap { position: absolute; top: 16px; left: 0; right: 0; margin: 0 auto; z-index: 5; width: fit-content; max-width: min(520px, calc(100% - 32px)); padding: 12px 16px 14px; border-radius: var(--radius); background: rgba(7, 6, 11, .92); border: 1px solid var(--amber); color: var(--fg); font-size: 14px; line-height: 1.45; text-wrap: pretty; overflow: hidden; opacity: 0; visibility: hidden; transition: opacity .25s, visibility 0s .25s; }
+#recap.on { opacity: 1; visibility: visible; transition: opacity .25s; }
+#recap .rc-h { display: block; color: var(--amber); font-size: 16px; font-style: italic; margin: 0 0 4px; }
+#recap ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+#recap li { overflow-wrap: anywhere; }
+#recap small { display: block; color: var(--dim); font-size: 12px; margin-top: 6px; }
+#recap .rc-acts { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; margin-top: 10px; }
+#recap .rc-go { min-height: 44px; padding: 0 18px; border-radius: var(--radius); border: 1px solid var(--amber); background: #2a2416; color: var(--amber); font: inherit; font-size: 15px; cursor: pointer; }
+#recap .rc-go:hover, #recap .rc-go:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+#recap .rc-hint { color: var(--dim); font-size: 12px; }
+#recap .rc-time { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: var(--amber); opacity: .7; transform-origin: left; }
+#recap.on .rc-time { animation: rc-time var(--rc-ms, 10s) linear forwards; }
+/* it waits while the pointer is on it (a device that hovers: a touch screen keeps :hover where it was last tapped) or the keyboard's focus is in it */
+#recap.on:has(:focus-visible) .rc-time { animation-play-state: paused; }
+@media (hover: hover) { #recap.on:hover .rc-time { animation-play-state: paused; } }
+@keyframes rc-time { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+#still { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 6; display: flex; flex-direction: column; align-items: center; gap: 6px; width: max-content; max-width: calc(100% - 24px); padding: 12px 16px; border-radius: var(--radius); background: rgba(7, 6, 11, .92); border: 1px solid var(--ctl-line); color: var(--fg); text-align: center; }
+#still[hidden] { display: none; }
+#still p { margin: 0; font-size: 15px; }
+#still small { color: var(--dim); font-size: 12px; text-wrap: pretty; }
+#still button { margin-top: 4px; min-height: 40px; padding: 8px 16px; border-radius: var(--radius); border: 1px solid var(--amber); background: transparent; color: var(--fg); font: inherit; font-size: 14px; cursor: pointer; }
+#still button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+@media (max-width: 640px), (max-aspect-ratio: 4/5) {
+  #recap { top: 62px; max-width: calc(100% - 24px); }
+}
+@media (prefers-reduced-motion: reduce) { #recap { transition: none; } }
+#start b { font-weight: normal; }
+
+/* the scene change's cover (cover.ts): above everything, two overlapping lids, then a solid fill */
+#cover { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; overflow: hidden; }
+#cover .lid { position: absolute; left: -4%; right: -4%; height: 53%; background: #040307; box-shadow: 0 0 48px 24px #040307; will-change: transform; transition: transform var(--lid-ms, 200ms) cubic-bezier(.6, 0, .4, 1); }
+#cover .lid.top { top: 0; transform: translateY(-125%); border-radius: 0 0 45% 45% / 0 0 22% 22%; }
+#cover .lid.bot { bottom: 0; transform: translateY(125%); border-radius: 45% 45% 0 0 / 22% 22% 0 0; }
+#cover.shut .lid { transform: none; }
+#cover .fill { position: absolute; inset: 0; background: #040307; opacity: 0; }
+#cover.covered .fill { opacity: 1; }
+#cover.rub .lid.top { animation: lid-rub 900ms ease-in-out infinite; }
+#cover.rub .lid.bot { animation: lid-rub-b 900ms ease-in-out infinite; }
+@keyframes lid-rub { 50% { transform: translateY(-1.5%); } }
+@keyframes lid-rub-b { 50% { transform: translateY(1.5%); } }
+@media (prefers-reduced-motion: reduce) { #cover .lid { transition: none; } #cover.rub .lid { animation: none; } }
+
+/* a bar control that is hidden stays hidden, whatever display its class gives it */
+#bar [hidden] { display: none !important; }
+
+/* text that changes with a choice keeps the room of its longest variant (nothing around it moves) */
+.reserve { display: grid; }
+.reserve > span { grid-area: 1 / 1; min-width: 0; }
+.reserve > .ghost { visibility: hidden; }
+/* the speech source: four steps, two by two when the panel is narrow */
+.seg.speech { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--ctl-line); }
+.seg.speech button, .seg.speech button:last-child { border: 0; } /* the 1 px gap draws every inner edge, the frame the outer one */
+/* the sound level: three steps that stack like a meter (a step lit fills every one below it) */
+.ladder .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; align-items: end; }
+.ladder .step { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-end; gap: 6px; min-height: 64px; padding: 4px 2px; background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
+.ladder .bar { display: block; height: calc(8px + 26px * var(--h)); border: 1px solid currentColor; opacity: .45; }
+.ladder .step[data-on=true] .bar { background: var(--acc, #ffb84d); border-color: var(--acc, #ffb84d); opacity: 1; }
+.ladder .step:focus-visible { outline: 2px solid var(--acc, #ffb84d); outline-offset: 2px; }
+.ladder .lbl { font-size: 13px; line-height: 1.2; white-space: nowrap; text-align: center; }
+.ladder .level { margin: 6px 0 0; font-size: 13px; opacity: .85; text-align: center; }
+/* a live follow's stage (watch.ts): connecting, reading the history, catching up, then live; at the top, the
+   recap card just below it. A dot pulses while it gets ready, and turns red once live. */
+#live-stage { position: absolute; top: 12px; left: 0; right: 0; margin: 0 auto; width: fit-content; max-width: calc(100% - 112px); z-index: 5; display: flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid var(--ctl-line); border-radius: 999px; background: rgba(7, 6, 11, .8); color: var(--fg); font-size: 13px; line-height: 1.3; pointer-events: none; transition: opacity .4s; }
+#live-stage[hidden] { display: none; }
+#live-stage i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--amber); animation: stage-pulse 1.2s ease-in-out infinite; }
+#live-stage:is([data-stage=live], [data-stage=waiting], [data-stage=quiet]) { opacity: .8; }
+#live-stage:is([data-stage=live], [data-stage=waiting], [data-stage=quiet]) i { background: #ff5a5a; animation: none; }
+#live-stage[data-stage=paused] i { background: var(--dim); animation: none; }
+@keyframes stage-pulse { 50% { opacity: .25; } }
+body:has(#live-stage:not([hidden])) #recap { top: 56px; }
+body.in-menu #live-stage { display: none; }
+/* a phone held sideways: the camera frames the laptop tightly, so the chip would sit on its title bar; once live the
+   bar's line says the state instead (watch.ts liveLine); the getting-ready steps keep the chip (short, and useful) */
+@media (max-height: 500px) and (min-aspect-ratio: 4/3) { #live-stage:is([data-stage=live], [data-stage=waiting], [data-stage=quiet]) { display: none; } }
+@media (prefers-reduced-motion: reduce) { #live-stage i { animation: none; } #live-stage { transition: none; } }
+/* who is at the desk (who-ui.ts): a face in the watch bar; on a wide screen its name beside it */
+#who-btn .who-name { display: none; }
+@media (min-width: 900px) { #who-btn { width: auto; padding: 0 12px; gap: 8px; display: inline-flex; align-items: center; } #who-btn .who-name { display: inline; font-size: 13px; } }
+#who-btn[hidden] { display: none; }
+/* how a saved replay plays (the Library): two choices at the top as it starts; they fade after a few seconds */
+#replay-how { position: absolute; top: 12px; left: 0; right: 0; margin: 0 auto; width: fit-content; max-width: calc(100% - 112px); z-index: 5; display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; border: 1px solid var(--ctl-line); border-radius: var(--radius); background: rgba(7, 6, 11, .85); transition: opacity .5s; }
+#replay-how[hidden] { display: none; }
+#replay-how.gone { opacity: 0; pointer-events: none; }
+#replay-how button { min-height: 40px; padding: 0 12px; background: var(--ctl); border: 1px solid var(--ctl-line); border-radius: var(--radius); color: var(--fg); font: inherit; font-size: 13px; cursor: pointer; }
+#replay-how button[aria-pressed="true"] { background: #2a2416; color: var(--amber); border-color: var(--amber); }
+#replay-how button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+body:has(#replay-how:not([hidden]):not(.gone)) #recap { top: 68px; }
+/* Zen (watch.ts zen): the way out, the scenes, the music, the sound, the time of day and full screen; they fade away
+   when still (no play, scrub or episode clock: Zen has no episode) */
+body.mode-zen :is(#play, #scrub, #time, #status, #who-btn, #episode-btn, #gear, #replay-how, #live-stage) { display: none !important; }
+body.mode-zen #bar, body.mode-zen #back { transition: opacity .6s ease; }
+body.mode-zen.zen-calm #bar, body.mode-zen.zen-calm #back { opacity: 0; pointer-events: none; }
+body.mode-zen.zen-calm { cursor: none; }
+body.mode-zen #sub { display: none; }

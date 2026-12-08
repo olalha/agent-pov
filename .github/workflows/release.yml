@@ -1,0 +1,44 @@
+name: Release
+
+# A push to main that changes the version in package.json releases it: a GitHub
+# release vX.Y.Z (which creates the tag) with that version's section of
+# CHANGELOG.md as its notes. A version that already has a release is skipped, so
+# other changes to package.json release nothing. "Run workflow" retries one.
+on:
+  push:
+    branches: [main]
+    paths: [package.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: GitHub release
+    # Only from the public repository itself: not from forks, nor while it is private.
+    if: github.repository == 'olalha/agent-pov' && !github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Release the version in package.json, if it is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(node -p 'require("./package.json").version')
+          if gh release view "v$version" >/dev/null 2>&1; then
+            echo "v$version is already released: nothing to do."
+            exit 0
+          fi
+          if ! awk -v v="$version" '$1 == "##" && $2 == v { found = 1 } END { exit !found }' CHANGELOG.md; then
+            echo "::error::CHANGELOG.md has no section \"## $version\""
+            exit 1
+          fi
+          awk -v v="$version" '$1 == "##" { p = ($2 == v); next } p' CHANGELOG.md > notes.md
+          gh release create "v$version" --target "$GITHUB_SHA" --title "agent-pov $version" --notes-file notes.md
